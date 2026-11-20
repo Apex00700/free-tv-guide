@@ -1684,3 +1684,43 @@ number,group,name,service,match,key,mychannels,original_name,include
 5347,More Channels,Yaquelaverite,TCL tv+,name,Yaquelaverite -TCL,,Yaquelaverite,no
 5348,More Channels,Young Hollywood,TCL tv+,name,Young Hollywood -TCL,,Young Hollywood,yes
 5349,More Channels,ZHC,Vizio WatchFree+,name,ZHC,,ZHC,yes
+7004,Sports,CombaTV (UK),Plex UK,id,64305451fc3be5947773c339-63f0ca427b78030ed9990309,,CombaTV,yes
+7007,Sports,Wrestling Legends TV (UK),Plex UK,id,64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5,,Wrestling Legends TV,yes
+7008,Sports,talkSPORT (UK),Samsung TV Plus UK,id,GB30003577,,talkSPORT,yes
+7009,Sports,Sky Sports Classics (UK),Samsung TV Plus UK,id,GB2700012HS,,Sky Sports Classics,yes
+7010,Sports,Sky Sports Stories (UK),Samsung TV Plus UK,id,GB2700013Y7,,Sky Sports Stories,yes
+7011,Sports,Racing TV Play (UK),Samsung TV Plus UK,id,GB4200009EC,,Racing TV Play,yes
+7012,Sports,Rally TV (UK),Pluto TV UK,id,696e024a7e92438c27a425a8,,Rally TV,yes
+7016,Sports,DP World Tour (UK),Samsung TV Plus UK,id,GB5200001TM,,DP World Tour,yes
+7019,Sports,Bundesliga (UK),Samsung TV Plus UK,id,GB3500002R8,,Bundesliga,yes
+7021,Sports,MODUS Super Series Darts (UK),Pluto TV UK,id,67063e78b2ffb10008195d08,,MODUS Super Series Darts,yes
+7022,Sports,Pluto TV Snooker 900 (UK),Pluto TV UK,id,655b7cbb2c46f300086f0afa,,Pluto TV Snooker 900,yes
+7023,Sports,Eurovision Sport (UK),Samsung TV Plus UK,id,GB3800003OS,,Eurovision Sport,yes
+7024,Sports,Golf Life (UK),Samsung TV Plus UK,id,GB1500003S4,,Golf Life,yes
+7025,Movies,British Screen Classics (UK),Pluto TV UK,id,65031534d545e9000881ed10,,British Screen Classics,yes
+7026,Movies,Curzon (UK),Pluto TV UK,id,68b5a7b69ac85c428f54c441,,Curzon,yes
+7028,Movies,Pluto TV Movies (UK),Pluto TV UK,id,5ad8d3a31b95267e225e4e09,,Pluto TV Movies,yes
+7035,Science & History,Pluto TV Space (UK),Pluto TV UK,id,5dbc2f98777f2e0009934ae7,,Pluto TV Space,yes
+7036,Science & History,Pluto TV Animals (UK),Pluto TV UK,id,5ddf8ea0d000120009bcad83,,Pluto TV Animals,yes
+7037,Science & History,Pluto TV Britain at War (UK),Pluto TV UK,id,625e8cb585ef320007806caf,,Pluto TV Britain at War,yes
+7038,Science & History,5 Exploring Britain (UK),Pluto TV UK,id,5ddf901280e3550009139c86,,5 Exploring Britain,yes
+7039,Science & History,History Hunters (UK),Pluto TV UK,id,65819fc1b9adc4000813f37d,,History Hunters,yes
+7040,Science & History,World War TV (UK),Pluto TV UK,id,6319ee0cf78bb10007ee5e6b,,World War TV,yes
+7100,News,CTV News (CA),Samsung TV Plus CA,id,CA1400004AE,,CTV News,no
+7101,News,Global News National (CA),Pluto TV CA,id,62cbef9ebb857100072fc187,,Global News National,no
+7102,News,CBC News Toronto (CA),Pluto TV CA,id,6536721dbfbaec00088687c0,,CBC News Toronto,no
+7103,News,CBC News British Columbia (CA),Pluto TV CA,id,66a8f01914a2bb00084dd86c,,CBC News British Columbia,no
+7104,News,Global News BC (CA),Pluto TV CA,id,62cbf063257170000724590c,,Global News BC,no
+7105,Comedy,CBC Comedy (CA),Samsung TV Plus CA,id,CABD1200043OK,,CBC Comedy,yes
+7106,Comedy,Corner Gas Channel by CTV (CA),Samsung TV Plus CA,id,CA1400007U9,,Corner Gas Channel by CTV,yes
+7107,Comedy,CTV Laughs (CA),Samsung TV Plus CA,id,CA1400005SO,,CTV Laughs,yes
+7108,Reality,CTV Gets Real (CA),Samsung TV Plus CA,id,CA35000025N,,CTV Gets Real,yes
+7109,Reality,The Mightiest by CTV (CA),Samsung TV Plus CA,id,CA1400009E5,,The Mightiest by CTV,yes
+7110,Reality,CTV Gridlock (CA),Samsung TV Plus CA,id,CA14000105P,,CTV Gridlock,yes
+7111,Food & Travel,CTV @ Home (CA),Samsung TV Plus CA,id,CA14000028T,,CTV @ Home,yes
+7112,Crime & Mystery,CTV Crime (CA),Plex CA,id,647f8d22a2fc3fadb4721685-68826b5fb6b2b3f8bed60009,,CTV Crime,yes
+7113,Movies,CTV Movies (CA),Plex CA,id,647f8d22a2fc3fadb4721685-68826aa6b6b2b3f8bed60007,,CTV Movies,yes
+7114,Movies,FilmRise Made In Canada (CA),Plex CA,id,647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c873,,FilmRise Made In Canada,yes
+7115,Sports,TSN The Ocho (CA),Samsung TV Plus CA,id,CA1400003R3,,TSN The Ocho,yes
+7116,Sports,DAZN TV (CA),Pluto TV CA,id,647f07e74cfc2c0008a2e557,,DAZN TV,yes
+7117,Movies,Pluto TV Comedy Movies (CA),Pluto TV CA,id,62ea3d24b8e02600071fa296,,Pluto TV Comedy Movies,yes
