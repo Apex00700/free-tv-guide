@@ -93,6 +93,12 @@ BCC = "https://raw.githubusercontent.com/BuddyChewChew"
 SOURCES = {  # service: (playlist URL, guide URL or None, id prefix)
     "Pluto TV":         (f"{BCC}/app-m3u-generator/main/playlists/plutotv_us.m3u", "https://i.mjh.nz/PlutoTV/us.xml.gz", "pluto"),
     "Samsung TV Plus":  (f"{BCC}/app-m3u-generator/main/playlists/samsungtvplus_us.m3u", "https://i.mjh.nz/SamsungTVPlus/us.xml.gz", "samsung"),
+    "Pluto TV UK":      (f"{BCC}/app-m3u-generator/main/playlists/plutotv_gb.m3u", "https://i.mjh.nz/PlutoTV/gb.xml.gz", "plutouk"),          # T-674 UK channels (APEX-LIVE staged)
+    "Samsung TV Plus UK": (f"{BCC}/app-m3u-generator/main/playlists/samsungtvplus_gb.m3u", "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz", "samsunguk"),
+    "Plex UK":          (f"{BCC}/app-m3u-generator/main/playlists/plex_gb.m3u", "https://i.mjh.nz/Plex/gb.xml.gz", "plexuk"),
+    "Pluto TV CA":      (f"{BCC}/app-m3u-generator/main/playlists/plutotv_ca.m3u", "https://i.mjh.nz/PlutoTV/ca.xml.gz", "plutoca"),          # T-678 Canada (APEX-LIVE staged)
+    "Samsung TV Plus CA": (f"{BCC}/app-m3u-generator/main/playlists/samsungtvplus_ca.m3u", "https://i.mjh.nz/SamsungTVPlus/ca.xml.gz", "samsungca"),
+    "Plex CA":          (f"{BCC}/app-m3u-generator/main/playlists/plex_ca.m3u", "https://i.mjh.nz/Plex/ca.xml.gz", "plexca"),
     "Roku Channel":     (f"{BCC}/app-m3u-generator/main/playlists/roku_all.m3u", "https://i.mjh.nz/Roku/all.xml.gz", "roku"),
     "Plex":             (f"{BCC}/app-m3u-generator/main/playlists/plex_us.m3u", "https://i.mjh.nz/Plex/us.xml.gz", "plex"),
     "Tubi":             (f"{BCC}/app-m3u-generator/main/playlists/tubi_all.m3u", f"{BCC}/app-m3u-generator/main/playlists/tubi_epg.xml", "tubi"),
