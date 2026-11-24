@@ -55,6 +55,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      - name: Wait for the artifact to settle
+        run: sleep 120
       - uses: actions/deploy-pages@v5
 
       # Keep-alive 1: tell GitHub this scheduled workflow is in use (resets the 60-day pause clock).
