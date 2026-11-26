@@ -44,6 +44,13 @@ GROUP_STYLE = {
     "Gaming & Anime":    ("#DD2C00", "Entertainment"),
     "Español":           ("#E64A19", "Entertainment"),
     "More Channels":     ("#424242", "Entertainment"),
+    # 13 Guide categories (GUIDE-CATEGORIES-2026-11-25): each reuses the style of its closest old group; names already above (Sports, News, Movies, Entertainment, Kids & Family, Crime & Mystery, Music) need no line.
+    "Local":                  ("#00897B", "News"),            # = Seattle Area
+    "Sci-Fi & Fantasy":       ("#455A64", "Entertainment"),   # = Entertainment
+    "Documentary & Science":  ("#5D4037", "Science"),         # = Science & History
+    "Lifestyle & Reality":    ("#A1663A", "Reality"),         # = Reality
+    "Comedy & Classic TV":    ("#9E9D24", "Comedy"),          # = Comedy
+    "Holiday":                ("#2E7D6B", "Lifestyle"),       # = Relax
 }
 # Pictures stored on the Shield itself (personal use; the images are never on GitHub — only these paths are).
 # Made by tools/make_backdrops.py on the PC. (The Shield's own logo files are no longer linked: see logos_local.txt below.)
@@ -51,6 +58,10 @@ SHIELD_MEDIA = "special://profile/media/"
 BACKDROPS = {"seattle-area": 4, "us-local-news": 3, "news": 3, "sports": 3, "movies": 3, "drama": 2, "crime-mystery": 3,
              "comedy": 2, "classic-tv": 1, "reality": 2, "game-shows": 2, "entertainment": 3, "kids-family": 2,
              "science-history": 3, "food-travel": 2, "music": 3, "relax": 3, "gaming-anime": 3, "more-channels": 2}
+# The backdrop pictures are folders already on the Shield (apex-backdrops/<slug>/<n>.jpg). The 13-category slugs have no folder of their own,
+# so they borrow the closest existing one (same mapping as GROUP_STYLE). Old names and the 7 shared names are unchanged.
+BACKDROP_ALIAS = {"local": "seattle-area", "sci-fi-fantasy": "entertainment", "documentary-science": "science-history",
+                  "lifestyle-reality": "reality", "comedy-classic-tv": "comedy", "holiday": "relax"}
 CARD_W, CARD_H = 1280, 720  # 720p cards: sharp when shown as the big background on a 4K TV
 # Apex Live's own logo cards (site/live-cards/<number>.jpg): sized for its tiles (~392x220 px at 1080p), empty padding
 # trimmed and every logo fitted into the same box (60% of the width x 50% of the height). Kodi's cards/ are unchanged.
@@ -806,6 +817,7 @@ def main():
         step = 1 if items else 2
         card = logo_for[gid] if "/cards/" in (logo_for[gid] or "") else ""
         slug = re.sub(r"[^a-z0-9]+", "-", e["p"]["group"].lower()).strip("-")
+        slug = BACKDROP_ALIAS.get(slug, slug)
         def no_art_tag(start):
             """Picture for a show that has none: the group's themed backdrop stored on the Shield (rotates hourly),
             else the channel's colored card. Apex TV shows the channel's logo on the tile in that case."""
