@@ -185,7 +185,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 316,Sports,Ryz Sports Network,Roku Channel,id,5f9c59c52f0ad475d90a33fdfd14d651,,Ryz Sports Network,yes
 317,Sports,SI TV,Xumo,id,99951601,,SI TV,yes
 318,Sports,Skull Bound TV,Local Now,id,LN_C34083CA-9A5E-4ED4-AB94-61145D1E3496,,Skull Bound TV,yes
-319,Sports,SLVR,Samsung TV Plus,id,US4700001B4,,SLVR,yes
+319,Sports,SLVR,Samsung TV Plus,id,US4700001B4,,SLVR,no
 320,Sports,Speed Sport 1,Plex,id,6a1610bebdf296985fd95603-69cab85156654a7a82926dad,,Speed Sport 1,yes
 321,Sports,SPEEDVISION,Plex,id,6a1610bebdf296985fd95603-6349ed0eb1adc4cfa571fd37,,SPEEDVISION,yes
 322,Sports,Spike Outdoors,Pluto TV,id,5c393cad2de254456f7ef8c2,,Spike Outdoors,yes
@@ -680,7 +680,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1258,Lifestyle & Reality,Operation Repo,Samsung TV Plus,id,USBC6000219D,,Operation Repo,yes
 1259,Lifestyle & Reality,Pawn Stars Plus,Pluto TV,id,6aab1f18c349e6a78bb489ad,,Pawn Stars Plus by History,yes
 1260,Lifestyle & Reality,PBS Antiques Roadshow,Roku Channel,id,856fca464da0544784204ba8f6161dac,,PBS Antiques Roadshow,yes
-1261,Lifestyle & Reality,Perform,Samsung TV Plus,id,USBB520002604,,Perform,yes
+1261,Lifestyle & Reality,Perform,Samsung TV Plus,id,USBB520002604,,Perform,no
 1262,Lifestyle & Reality,Pluto TV Backcountry,Pluto TV,id,5cabdf1437b88b26947346b2,,Pluto TV Backcountry,yes
 1263,Lifestyle & Reality,Pluto TV Cars,Pluto TV,id,5812b3a4249444e05d09cc46,,Pluto TV Cars,yes
 1264,Lifestyle & Reality,Pluto TV Competition,Pluto TV,id,603fde9026ecbf0007752c2c,,Pluto TV Competition,yes
@@ -899,7 +899,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1683,Kids & Family,Strawberry Shortcake & Friends,Pluto TV,id,667f393836a2f90008fd17c0,,Strawberry Shortcake and Friends,yes
 1684,Kids & Family,Super Mario Brothers,Roku Channel,id,a3c405bfca9b525983054aa761b10dfb,,Super Mario Brothers,yes
 1685,Kids & Family,Teletubbies,Xumo,id,99991761,,Teletubbies,yes
-1686,Kids & Family,TG Junior,Samsung TV Plus,id,USBB3600001R6,,TG Junior,yes
+1686,Kids & Family,TG Junior,Samsung TV Plus,id,USBB3600001R6,,TG Junior,no
 1687,Kids & Family,The Addams Family,Xumo,id,99951578,,The Addams Family,yes
 1688,Kids & Family,The LEGO Channel,Samsung TV Plus,id,USBA2300001S8,,The LEGO Channel,yes
 1689,Kids & Family,Toon Goggles,Xumo,id,99991268,,Toon Goggles,yes
@@ -978,7 +978,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1867,Documentary & Science,Xplore,Samsung TV Plus,id,USBC2100008DP,,Xplore,yes
 1868,Documentary & Science,Nature & Wildlife,Xumo,id,99951218,,Xumo Free Nature & Wildlife TV,yes
 1869,Science & History,ZenLIFE by Stingray,Pluto TV,id,696998dfa2b623e8b20125a3,,ZenLIFE by Stingray,no
-1900,Lifestyle & Reality,4UV,Samsung TV Plus,id,USBD70000412,,4UV,yes
+1900,Lifestyle & Reality,4UV,Samsung TV Plus,id,USBD70000412,,4UV,no
 1901,Lifestyle & Reality,@Home DIY,Xumo,id,99951482,,@Home DIY,yes
 1902,Lifestyle & Reality,All Chewed Up,LG Channels,id,allchewedup_amg00497c33_us,,All Chewed Up,yes
 1903,Food & Travel,Amazon Live,Samsung TV Plus,id,US4900004KP,,Amazon Live,no
@@ -1352,7 +1352,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5015,More Channels,ACE TV,FreeLiveSports,name,ACE TV,,ACE TV,no
 5016,News,Action News 5 Memphis,Vizio WatchFree+,name,Action News 5 Memphis,,Action News 5 Memphis,yes
 5017,News,Action News Jax,Xumo,name,Action News Jax,,Action News Jax,yes
-5018,Sports,Action Plus,FreeLiveSports,name,Action Plus,,Action Plus,yes
+5018,Sports,Action Plus,FreeLiveSports,name,Action Plus,,Action Plus,no
 5019,More Channels,Actualidad 360,TCL tv+,name,Actualidad 360 -TCL (Geo),,Actualidad 360 (Geo),no
 5020,Sports,Adventure Zone Sports,FreeLiveSports,name,Adventure Zone Sports Network,,Adventure Zone Sports Network,yes
 5021,Documentary & Science,Air and Space .US,TCL tv+,name,Air and Space .US -TCL,,Air and Space .US,yes
@@ -1379,7 +1379,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5042,News,Boston 25,Xumo,name,Boston 25,,Boston 25,yes
 5043,More Channels,Brat TV other alt,TCL tv+,name,Brat TV other alt -TCL,,Brat TV other alt,no
 5044,News,Breaking News,Vizio WatchFree+,name,Breaking News,,Breaking News,yes
-5045,Lifestyle & Reality,Business Rockstars,DistroTV,name,Business Rockstars,,Business Rockstars,yes
+5045,Lifestyle & Reality,Business Rockstars,DistroTV,name,Business Rockstars,,Business Rockstars,no
 5046,More Channels,Camino al Cielo,Vizio WatchFree+,name,Camino al Cielo,,Camino al Cielo,no
 5047,More Channels,CBS 47 Fox 30 Action News Jax,Vizio WatchFree+,name,CBS 47 Fox 30 Action News Jax,,CBS 47 Fox 30 Action News Jax,no
 5048,News,CBS 6,Vizio WatchFree+,name,CBS 6,,CBS 6,yes
@@ -1408,7 +1408,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5071,Lifestyle & Reality,Dont tell the Bride,TCL tv+,name,Dont tell the Bride -TCL,,Dont tell the Bride,yes
 5072,Entertainment,Dungeon TV,DistroTV,name,Dungeon TV,,Dungeon TV,yes
 5073,Sports,eClutch Access,FreeLiveSports,name,eClutch Access,,eClutch Access,yes
-5074,Entertainment,Emotional,TCL tv+,name,Emotional -TCL,,Emotional,yes
+5074,Entertainment,Emotional,TCL tv+,name,Emotional -TCL,,Emotional,no
 5075,Lifestyle & Reality,Escape TV,FreeLiveSports,name,Escape TV,,Escape TV,yes
 5076,Sports,Eurovision Sport,FreeLiveSports,name,Eurovision Sport,,Eurovision Sport,no
 5077,More Channels,Expedientes Sobrenaturales,Local Now,name,Expedientes Sobrenaturales,,Expedientes Sobrenaturales,no
@@ -1468,10 +1468,10 @@ number,group,name,service,match,key,mychannels,original_name,include
 5131,Sports,HOMERUN TV,FreeLiveSports,name,HOMERUN TV,,HOMERUN TV,yes
 5132,Crime & Mystery,Homicide,TCL tv+,name,Homicide -TCL,,Homicide,yes
 5133,Sports,HOOP TV,FreeLiveSports,name,HOOP TV,,HOOP TV,yes
-5134,Sports,HorizonSports,FreeLiveSports,name,HorizonSports,,HorizonSports,yes
+5134,Sports,HorizonSports,FreeLiveSports,name,HorizonSports,,HorizonSports,no
 5135,Lifestyle & Reality,Horse & Country,FreeLiveSports,name,Horse & Country,,Horse & Country,yes
 5136,Lifestyle & Reality,Horse TV,FreeLiveSports,name,Horse TV,,Horse TV,yes
-5137,Lifestyle & Reality,House,Vizio WatchFree+,name,House,,House,yes
+5137,Lifestyle & Reality,House,Vizio WatchFree+,name,House,,House,no
 5138,Lifestyle & Reality,Hunt Fish TV,FreeLiveSports,name,Hunt Fish TV,,Hunt Fish TV,yes
 5139,Crime & Mystery,I (Almost) Got Away With It,Vizio WatchFree+,name,I (Almost) Got Away With It,,I (Almost) Got Away With It,yes
 5140,News,Idaho News 6,Vizio WatchFree+,name,Idaho News 6,,Idaho News 6,yes
@@ -1632,7 +1632,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5295,News,Valuetainment,Vizio WatchFree+,name,Valuetainment,,Valuetainment,yes
 5296,Entertainment,Vice: Dark Side Of,Vizio WatchFree+,name,Vice: Dark Side Of,,Vice: Dark Side Of,yes
 5297,Entertainment,Watch Mojo .US,TCL tv+,name,Watch Mojo .US -TCL,,Watch Mojo .US,yes
-5298,Kids & Family,Watchit Kid!,DistroTV,name,Watchit Kid!,,Watchit Kid!,yes
+5298,Kids & Family,Watchit Kid!,DistroTV,name,Watchit Kid!,,Watchit Kid!,no
 5299,Movies,Watchit Scream!,DistroTV,name,Watchit Scream!,,Watchit Scream!,yes
 5300,News,WAVE Now Louisville,Vizio WatchFree+,name,WAVE Now Louisville,,WAVE Now Louisville,yes
 5301,News,WBRC Fox 6 News Birmingham,Vizio WatchFree+,name,WBRC Fox 6 News Birmingham,,WBRC Fox 6 News Birmingham,yes
@@ -1649,7 +1649,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5312,More Channels,Wedo TV Amor Spanish,TCL tv+,name,Wedo TV Amor Spanish -TCL,,Wedo TV Amor Spanish,no
 5313,More Channels,Wedo TV Movies Norwegien subtitles,TCL tv+,name,Wedo TV Movies Norwegien subtitles -TCL,,Wedo TV Movies Norwegien subtitles,no
 5314,More Channels,Wedo TV Movies Swedish subtitles,TCL tv+,name,Wedo TV Movies Swedish subtitles -TCL,,Wedo TV Movies Swedish subtitles,no
-5315,Sports,Wedotv Sports,TCL tv+,name,Wedotv Sports -TCL,,Wedotv Sports,yes
+5315,Sports,Wedotv Sports,TCL tv+,name,Wedotv Sports -TCL,,Wedotv Sports,no
 5316,More Channels,WFSB Eyewitness News 3 Connecticut,Vizio WatchFree+,name,WFSB Eyewitness News 3 Connecticut,,WFSB Eyewitness News 3 Connecticut,no
 5317,More Channels,WFTV 9 Central Florida,Vizio WatchFree+,name,WFTV 9 Central Florida,,WFTV 9 Central Florida,no
 5318,News,WFTV Orlando,Xumo,name,WFTV Orlando,,WFTV Orlando,yes
