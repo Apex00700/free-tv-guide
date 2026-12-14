@@ -72,7 +72,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 203,Sports,AWSN,Pluto TV,id,682e43b21295f98347710917,,AWSN,yes
 204,Sports,Azteca Deportes Network LITE 3,Roku Channel,id,04be54c79d1f55d0909e684f64f9fb57,,Azteca Deportes Network LITE 3,no
 205,Sports,Bassmaster,Roku Channel,id,9210a8fbeab66e9d1ce20c187804ee7d,,Bassmaster,yes
-206,Sports,Baywatch,Roku Channel,id,ab47c5037be851e6a929a4d09daafeac,,Baywatch,yes
+206,Entertainment,Baywatch,Roku Channel,id,ab47c5037be851e6a929a4d09daafeac,,Baywatch,yes
 207,Sports,beIN SPORTS XTRA,Xumo,id,99991387,,beIN SPORTS XTRA,yes
 208,Sports,beIN SPORTS XTRA en Español,Xumo,id,99991785,,beIN SPORTS XTRA en Español,no
 209,Sports,Bellator MMA,Pluto TV,id,5ebc8688f3697d00072f7cf8,,Bellator MMA,yes
@@ -107,7 +107,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 238,Sports,Fight Network,Plex,id,6a1610bebdf296985fd95603-606605549dbfca002d2ae877,,Fight Network,yes
 239,Sports,FILMEX,Roku Channel,id,1e2a4ec82eb65f729ad7484337c0bcd4,,FILMEX,no
 240,Sports,FILMEX Clásico,Roku Channel,id,50cd4d6c632d5172834eb5b77fa395c6,,FILMEX Clásico,no
-241,Sports,FilmRise Western,Roku Channel,id,c5a72a598a355db4b1781ca075280773,,FilmRise Western,yes
+241,Movies,FilmRise Western,Roku Channel,id,c5a72a598a355db4b1781ca075280773,,FilmRise Western,yes
 242,Sports,FloHockey 24/7,LG Channels,id,flohockey247_amg02278c6_us,,FloHockey 24/7,yes
 243,Sports,FloRacing 24/7,Roku Channel,id,58e6bfd1c4819af32ead547dbc82e1f8,,FloRacing 24/7,yes
 244,Sports,FloSports Channel,LG Channels,id,flosportschannel_amg02278c7_us,,FloSports Channel,yes
@@ -127,12 +127,12 @@ number,group,name,service,match,key,mychannels,original_name,include
 258,Sports,GoPro TV,Local Now,id,LN_592F6656-8FF0-4226-9365-53D1879F1F09,,GoPro TV,yes
 259,Sports,HBCU Go!,Local Now,id,LN_6F14011F-0ECA-4FB0-848D-A367216723C6,,HBCU Go!,yes
 260,Sports,HBO Boxing,Xumo,id,99951469,,HBO Boxing,yes
-261,Sports,Highway Thru Hell,Roku Channel,id,0b8a86b44ef0780c3b3226a63be07e0f,,Highway Thru Hell,yes
+261,Lifestyle & Reality,Highway Thru Hell,Roku Channel,id,0b8a86b44ef0780c3b3226a63be07e0f,,Highway Thru Hell,yes
 262,Sports,Hong Kong Fight Club,Plex,id,6a1610bebdf296985fd95603-687e47c33f6f86f29359b2c7,,Hong Kong Fight Club,yes
-263,Sports,In The Heat of the Night,Roku Channel,id,108bd1c824eaca47592ec02c00f0a18a,,In The Heat of the Night,yes
+263,Entertainment,In The Heat of the Night,Roku Channel,id,108bd1c824eaca47592ec02c00f0a18a,,In The Heat of the Night,yes
 264,Sports,ITV Deportes,LG Channels,id,itvdeportes_itvdep_US,,ITV Deportes,no
 265,Sports,Jesser,Tubi,id,400000296,,Jesser,yes
-266,Sports,Lionsgate Network,Roku Channel,id,94414bbf0f694f521a8f5fea5ca4e1f6,,Lionsgate Network,yes
+266,Movies,Lionsgate Network,Roku Channel,id,94414bbf0f694f521a8f5fea5ca4e1f6,,Lionsgate Network,yes
 267,Sports,Locked On College Sports,Local Now,id,LN_04935AA0-65BE-43C5-8E32-55C4304C64F0,,Locked On College Sports,yes
 268,Sports,Locked on NBA,Local Now,id,LN_D2300A27-E817-470E-86DD-04E2B176F870,,Locked on NBA,yes
 269,Sports,Locked On NFL,Local Now,id,LN_1C62948D-D926-43A3-93F6-86EEC49CC051,,Locked On NFL,yes
@@ -141,7 +141,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 272,Sports,Locked On Sports Today,Local Now,id,LN_4CE5A5DE-CDEC-460A-B520-C37E1ABB1813,,Locked On Sports Today,yes
 273,Sports,Man City 24/7,Plex,id,6a1610bebdf296985fd95603-6aa9c4a3083227098739435b,,Man City 24/7,yes
 274,Sports,Matthew Berry’s Fantasy Life,LG Channels,id,fantasylife_fanfl_US,,Matthew Berry’s Fantasy Life,yes
-275,Sports,Maverick Black Cinema,Roku Channel,id,834e2a09799752b3be7ecaab726b7242,,Maverick Black Cinema,yes
+275,Movies,Maverick Black Cinema,Roku Channel,id,834e2a09799752b3be7ecaab726b7242,,Maverick Black Cinema,yes
 276,Sports,MeatEater,Samsung TV Plus,id,US21000043S,,MeatEater,yes
 277,Sports,Mecum TV,Roku Channel,id,11b69d01eadbc0259b0d05042a49f842,,Mecum TV,yes
 278,Sports,MiLB,Samsung TV Plus,id,US4100032W9,,MiLB,yes
@@ -149,8 +149,8 @@ number,group,name,service,match,key,mychannels,original_name,include
 280,Sports,Monster Jam,Roku Channel,id,a361d429db9e46665be277da42af89a4,,Monster Jam,yes
 281,Sports,MotoAmerica TV,Samsung TV Plus,id,US1000014I6,,MotoAmerica TV,yes
 282,Sports,MotoGP Channel,Samsung TV Plus,id,US3500007C4,,MotoGP Channel,yes
-283,Sports,Movie Hub,Roku Channel,id,d32267711c6a5cf36520716c96b5b3fa,,Movie Hub,yes
-284,Sports,Movie Hub Action,Roku Channel,id,c5cbd4129753f5732d7160596440404f,,Movie Hub Action,yes
+283,Movies,Movie Hub,Roku Channel,id,d32267711c6a5cf36520716c96b5b3fa,,Movie Hub,yes
+284,Movies,Movie Hub Action,Roku Channel,id,c5cbd4129753f5732d7160596440404f,,Movie Hub Action,yes
 285,Sports,MSG SportsZone,Samsung TV Plus,id,USBD300021B8,,MSG SportsZone,yes
 286,Sports,NASCAR Channel,Xumo,id,99951413,,NASCAR Channel,yes
 287,Sports,NBC Sports NOW,Xumo,id,99951253,,NBC Sports NOW,yes
@@ -163,7 +163,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 294,Sports,Outside TV,Samsung TV Plus,id,USAJ3504707A,,Outside TV,yes
 295,Sports,Overtime,Samsung TV Plus,id,US33000154M,,Overtime,yes
 296,Sports,Pac-12 Insider,Samsung TV Plus,id,USBA300034DB,,Pac-12 Insider,yes
-297,Sports,Pam Grier's Soul Flix,Roku Channel,id,e7b30e2a58409242100d0edd2bfebbfd,,Pam Grier's Soul Flix,yes
+297,Movies,Pam Grier's Soul Flix,Roku Channel,id,e7b30e2a58409242100d0edd2bfebbfd,,Pam Grier's Soul Flix,yes
 298,Sports,PBR RidePass,Xumo,id,99951388,,PBR RidePass,yes
 299,Sports,PFL,Samsung TV Plus,id,US350000231,,PFL,yes
 300,Sports,PFL MMA,Roku Channel,id,e46ac8cd0299b4c5f1403d999a432561,,PFL MMA,yes
@@ -173,7 +173,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 304,Sports,PickleballTV,Xumo,id,99951390,,PickleballTV,yes
 305,Sports,Poker Night in America,Local Now,id,LN_780DDE63-269A-4B71-A59D-CD0B3F56FD4A,,Poker Night in America,yes
 306,Sports,PokerGO,Xumo,id,99991633,,PokerGO,yes
-307,Sports,PopCorn Central,Roku Channel,id,a208207740dabd5e846e107b84db9123,,PopCorn Central,yes
+307,Movies,PopCorn Central,Roku Channel,id,a208207740dabd5e846e107b84db9123,,PopCorn Central,yes
 308,Sports,POWERNATION,Roku Channel,id,ca25dfba8ba45a1bb277c8b0ca8f56c4,,POWERNATION,yes
 309,Sports,PowerSports World,Local Now,id,LN_662F6B8A-1762-479D-A542-4A6D78574774,,PowerSports World,yes
 310,Sports,PursuitUp,Xumo,id,99991648,,PursuitUp,yes
@@ -215,7 +215,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 346,Sports,UEFA.tv,Tubi,id,400000304,,UEFA.tv,yes
 347,Sports,UFC,Xumo,id,99951134,,UFC,yes
 348,Sports,Unbeaten Sports,Roku Channel,id,98cafb7f4b01848a967fda4bd2225bd7,,Unbeaten Sports,yes
-349,Sports,Universal Westerns,Roku Channel,id,8346cc0f3d415e39875fca80b67fd951,,Universal Westerns,yes
+349,Movies,Universal Westerns,Roku Channel,id,8346cc0f3d415e39875fca80b67fd951,,Universal Westerns,yes
 350,Sports,ViX Lo Mejor de Liga MX,Roku Channel,id,35633f08c98857cb9e85c91eae17c0d5,,ViX Lo Mejor de Liga MX,no
 351,Sports,Waypoint TV,Xumo,id,99991358,,Waypoint TV,yes
 352,Sports,Willow Sports,Xumo,id,99951406,,Willow Sports,yes
@@ -224,11 +224,11 @@ number,group,name,service,match,key,mychannels,original_name,include
 355,Sports,World Billiards TV,Plex,id,6a1610bebdf296985fd95603-68b9f334fc12601028c5651e,,World Billiards TV,yes
 356,Sports,World Poker Tour,Xumo,id,99991317,,World Poker Tour,yes
 357,Sports,World Surf League,Local Now,id,LN_49FEA0F7-7177-48B1-A3B2-46FE867C214F,,World Surf League,yes
-358,Sports,Xena,Roku Channel,id,302d8d86738c0ab83d0ca3a5e2df3492,,Xena,yes
+358,Entertainment,Xena,Roku Channel,id,302d8d86738c0ab83d0ca3a5e2df3492,,Xena,yes
 359,Sports,Xtreme Outdoor,Xumo,id,99951554,,Xtreme Outdoor by History,yes
 360,Sports,Xtreme Outdoor Presented,Samsung TV Plus,id,USAK3508706A,,Xtreme Outdoor Presented by HISTORY,no
 361,Sports,Yahoo! Sports,Samsung TV Plus,id,US3200012O8,,Yahoo! Sports Network,yes
-362,Sports,Z Nation,Roku Channel,id,f99fa811e587e924c1aeebfe3d7f575f,,Z Nation,yes
+362,Entertainment,Z Nation,Roku Channel,id,f99fa811e587e924c1aeebfe3d7f575f,,Z Nation,yes
 500,Movies,00s Replay,Pluto TV,id,62ba60f059624e000781c436,,00s Replay,yes
 501,Movies,21 Jump Street,Samsung TV Plus,id,USBB320000397,,21 Jump Street,yes
 502,Movies,24 Hour Free Movies,Plex,id,6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d,,24 Hour Free Movies,yes
@@ -748,14 +748,14 @@ number,group,name,service,match,key,mychannels,original_name,include
 1503,Entertainment,American Ninja Warrior,Roku Channel,id,eec9d131b4095083a23c485d804c8b2d,,American Ninja Warrior,yes
 1504,Documentary & Science,Ancient Aliens,Roku Channel,id,fe08b9ce5c80c8a52c5253d026d9395c,,Ancient Aliens,yes
 1505,Entertainment,Azteca Internacional,Roku Channel,id,5e709cfe55d955ec899903cde681a5a4,,Azteca Internacional,no
-1506,Entertainment,BBC Top Gear,LG Channels,id,bbctopgear8minother_bbctgsf_US,,BBC Top Gear,yes
+1506,Lifestyle & Reality,BBC Top Gear,LG Channels,id,bbctopgear8minother_bbctgsf_US,,BBC Top Gear,yes
 1507,Entertainment,Best of Dr. Phil,Roku Channel,id,6d4ae9d9d0df5122a0811cff961b24b2,,Best of Dr. Phil,yes
 1508,Entertainment,BET Pluto TV,Pluto TV,id,5ca670f6593a5d78f0e85aed,,BET Pluto TV,yes
-1509,Entertainment,Black Enterprise Streaming TV,Local Now,id,LN_34BB5F8F-9AD6-45F7-A897-0A4574D5F8EC,,Black Enterprise Streaming Television,yes
+1509,Lifestyle & Reality,Black Enterprise Streaming TV,Local Now,id,LN_34BB5F8F-9AD6-45F7-A897-0A4574D5F8EC,,Black Enterprise Streaming Television,yes
 1510,Entertainment,Candyjar,Roku Channel,id,e9d183acab06314b2bcddbb7ed391e70,,Candyjar,yes
 1511,Entertainment,Caso Cerrado,Roku Channel,id,0de9839c79b758589c580dcdd4b40a8a,,Caso Cerrado,no
-1512,Entertainment,Chaos on Cam,Roku Channel,id,99e44ea6699928b32c444dce774b9b32,,Chaos on Cam by A&E,yes
-1513,Entertainment,Cheaters,Roku Channel,id,363301aa078e555ebd034290488bc9cf,,Cheaters,yes
+1512,Lifestyle & Reality,Chaos on Cam,Roku Channel,id,99e44ea6699928b32c444dce774b9b32,,Chaos on Cam by A&E,yes
+1513,Lifestyle & Reality,Cheaters,Roku Channel,id,363301aa078e555ebd034290488bc9cf,,Cheaters,yes
 1514,Entertainment,Complex TV,Roku Channel,id,2a243861dea754eabb13a92e1106a4af,,Complex TV,yes
 1515,Entertainment,Confess by Nosey,Roku Channel,id,390053bfbc6858999cb0d6354b57d938,,Confess by Nosey,yes
 1516,Entertainment,Cuando Los Angeles Caen,Roku Channel,id,a61227fe8ede21ffc0e223763ccbe42f,,Cuando Los Angeles Caen,no
@@ -779,7 +779,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1534,Entertainment,JoySauce Network,Roku Channel,id,c286329d1f29a733310084d34ad01f3c,,JoySauce Network,yes
 1535,Entertainment,Jubilee,Tubi,id,400000287,,Jubilee,yes
 1536,Entertainment,Kalogeras Sisters,Roku Channel,id,6212fc29da09d7938c80b54a09f3fd69,,Kalogeras Sisters TV,yes
-1537,Entertainment,Life with Derek,Roku Channel,id,223627443ebe5007b1b9461cc1ea297e,,Life with Derek,yes
+1537,Comedy & Classic TV,Life with Derek,Roku Channel,id,223627443ebe5007b1b9461cc1ea297e,,Life with Derek,yes
 1538,Entertainment,Logo Pluto TV,Pluto TV,id,5ce5a8954311f992edbe1da2,,Logo Pluto TV,yes
 1539,Entertainment,Made In Hollywood,Plex,id,6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0,,Made In Hollywood,yes
 1540,Entertainment,Midsomer Murders,Roku Channel,id,d1e4e369eda359c897e1fdfd8286b19b,,Midsomer Murders,yes
@@ -788,7 +788,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1543,Entertainment,Mythical 24/7,Tubi,id,400000290,,Mythical 24/7,yes
 1544,Lifestyle & Reality,Nosey,Roku Channel,id,d216c2141a835cfcbe34a7d1b7d2e078,,Nosey,yes
 1545,Entertainment,Novelísima,Roku Channel,id,b55fbe1ff60e55a688fdaa35dd790083,,Novelísima,no
-1546,Entertainment,On Patrol: Live,LG Channels,id,FREQ1287-US,,On Patrol: Live,yes
+1546,Lifestyle & Reality,On Patrol: Live,LG Channels,id,FREQ1287-US,,On Patrol: Live,yes
 1547,Entertainment,Paramount+ Picks,Pluto TV,id,5ff8c708653d080007361b14,,Paramount+ Picks,yes
 1548,Entertainment,Penn & Teller: Fool Us,Roku Channel,id,395e5ab16c63e8c58af0680395af35a6,,Penn & Teller: Fool Us,yes
 1549,Entertainment,Pluto TV Pride,Pluto TV,id,69fa3faab9c0f0d444e64de3,,Pluto TV Pride,yes
@@ -797,13 +797,13 @@ number,group,name,service,match,key,mychannels,original_name,include
 1552,Entertainment,Revolt Mixtape,Roku Channel,id,07143b8eb2940144933e5faadb8c19e2,,Revolt Mixtape,yes
 1553,Entertainment,Revry,Xumo,id,99991296,,Revry,yes
 1554,Entertainment,Robot Wars by Mech+,Plex,id,6a1610bebdf296985fd95603-6470477fe536e0faaf10be9d,,Robot Wars by Mech+,yes
-1555,Entertainment,Dick Van Dyke Show,Roku Channel,id,b84d4953c086589c9d5202b7895552a7,,The Dick Van Dyke Show,yes
+1555,Comedy & Classic TV,Dick Van Dyke Show,Roku Channel,id,b84d4953c086589c9d5202b7895552a7,,The Dick Van Dyke Show,yes
 1556,Entertainment,Ed Sullivan Show,Roku Channel,id,707e6e216be8369fb30f6960f8cf667e,,The Ed Sullivan Show,yes
 1557,Entertainment,Graham Norton Show,Roku Channel,id,5934441271a0583124d84d704f600bcc,,The Graham Norton Show,yes
 1558,Entertainment,The Masked Singer,Roku Channel,id,34b686f999ecaacfbcd91bb5195c3124,,The Masked Singer,yes
 1559,Entertainment,TMZ,Tubi,id,641496,,TMZ,yes
 1560,Entertainment,Top Barça,Roku Channel,id,b3eb95a883bfcd7b458d9ec965cedb35,,Top Barça,no
-1561,Entertainment,Tribeca,LG Channels,id,tribeca_tribe_US,,Tribeca,yes
+1561,Movies,Tribeca,LG Channels,id,tribeca_tribe_US,,Tribeca,yes
 1562,Entertainment,TV One Stars & Stories,Xumo,id,99951379,,TV One Stars & Stories,yes
 1563,Entertainment,TVOAI Channel,Roku Channel,id,a77b94bceefad7df653d27acc05ae420,,TVOAI Channel,no
 1564,Entertainment,Unspeakable,Roku Channel,id,11a0e337ea9b53d4b7a9517e219d7f5b,,Unspeakable,yes
@@ -1348,19 +1348,19 @@ number,group,name,service,match,key,mychannels,original_name,include
 5011,News,ABC 2 WBAY-TV Green Bay,Vizio WatchFree+,name,ABC 2 WBAY-TV Green Bay,,ABC 2 WBAY-TV Green Bay,yes
 5012,News,ABC 27,Vizio WatchFree+,name,ABC 27,,ABC 27,yes
 5013,News,ABC15 Arizona,Vizio WatchFree+,name,ABC15 Arizona,,ABC15 Arizona,yes
-5014,Entertainment,Absinthe TV,FreeLiveSports,name,Absinthe TV,,Absinthe TV,yes
+5014,Sports,Absinthe TV,FreeLiveSports,name,Absinthe TV,,Absinthe TV,yes
 5015,More Channels,ACE TV,FreeLiveSports,name,ACE TV,,ACE TV,no
 5016,News,Action News 5 Memphis,Vizio WatchFree+,name,Action News 5 Memphis,,Action News 5 Memphis,yes
 5017,News,Action News Jax,Xumo,name,Action News Jax,,Action News Jax,yes
-5018,Entertainment,Action Plus,FreeLiveSports,name,Action Plus,,Action Plus,yes
+5018,Sports,Action Plus,FreeLiveSports,name,Action Plus,,Action Plus,yes
 5019,More Channels,Actualidad 360,TCL tv+,name,Actualidad 360 -TCL (Geo),,Actualidad 360 (Geo),no
 5020,Sports,Adventure Zone Sports,FreeLiveSports,name,Adventure Zone Sports Network,,Adventure Zone Sports Network,yes
 5021,Documentary & Science,Air and Space .US,TCL tv+,name,Air and Space .US -TCL,,Air and Space .US,yes
 5022,More Channels,Air & Space .US alt,TCL tv+,name,Air and Space .US alt -TCL,,Air and Space .US alt,no
 5023,More Channels,Alien Nation,Vizio WatchFree+,name,Alien Nation,,Alien Nation,no
-5024,Entertainment,American Stories,Local Now,name,American Stories Network,,American Stories Network,yes
+5024,Lifestyle & Reality,American Stories,Local Now,name,American Stories Network,,American Stories Network,yes
 5025,More Channels,Aqui y Ahora,Vizio WatchFree+,name,Aqui y Ahora,,Aqui y Ahora,no
-5026,Entertainment,Artflix .US,TCL tv+,name,Artflix .US -TCL,,Artflix .US,yes
+5026,Movies,Artflix .US,TCL tv+,name,Artflix .US -TCL,,Artflix .US,yes
 5027,Lifestyle & Reality,Awe,TCL tv+,name,Awe -TCL,,Awe,yes
 5028,Lifestyle & Reality,Awe Plus,TCL tv+,name,Awe Plus -TCL,,Awe Plus,yes
 5029,Sports,AYM Sports,FreeLiveSports,name,AYM Sports,,AYM Sports,yes
@@ -1373,18 +1373,18 @@ number,group,name,service,match,key,mychannels,original_name,include
 5036,Kids & Family,Beyblade,TCL tv+,name,Beyblade (Geo) -TCL,,Beyblade (Geo),yes
 5037,More Channels,Beyblade German French Spanish,TCL tv+,name,Beyblade -TCL German French Spanish (Geo),,Beyblade German French Spanish (Geo),no
 5038,Sports,Big 12 Network,FreeLiveSports,name,Big 12 Network,,Big 12 Network,yes
-5039,Entertainment,Bigtjme .US,TCL tv+,name,Bigtjme .US -TCL,,Bigtjme .US,yes
+5039,Movies,Bigtjme .US,TCL tv+,name,Bigtjme .US -TCL,,Bigtjme .US,yes
 5040,More Channels,Bodas+,Local Now,name,Bodas+,,Bodas+,no
 5041,Entertainment,Bonanza-Billies TV,Vizio WatchFree+,name,Bonanza-Billies TV,,Bonanza-Billies TV,yes
 5042,News,Boston 25,Xumo,name,Boston 25,,Boston 25,yes
 5043,More Channels,Brat TV other alt,TCL tv+,name,Brat TV other alt -TCL,,Brat TV other alt,no
 5044,News,Breaking News,Vizio WatchFree+,name,Breaking News,,Breaking News,yes
-5045,Entertainment,Business Rockstars,DistroTV,name,Business Rockstars,,Business Rockstars,yes
+5045,Lifestyle & Reality,Business Rockstars,DistroTV,name,Business Rockstars,,Business Rockstars,yes
 5046,More Channels,Camino al Cielo,Vizio WatchFree+,name,Camino al Cielo,,Camino al Cielo,no
 5047,More Channels,CBS 47 Fox 30 Action News Jax,Vizio WatchFree+,name,CBS 47 Fox 30 Action News Jax,,CBS 47 Fox 30 Action News Jax,no
 5048,News,CBS 6,Vizio WatchFree+,name,CBS 6,,CBS 6,yes
 5049,More Channels,CGTN Global Biz,DistroTV,name,CGTN Global Biz,,CGTN Global Biz,no
-5050,Entertainment,Charlie .US,TCL tv+,name,Charlie .US -TCL,,Charlie .US,yes
+5050,Movies,Charlie .US,TCL tv+,name,Charlie .US -TCL,,Charlie .US,yes
 5051,Lifestyle & Reality,Chef vs Chef,Vizio WatchFree+,name,Chef vs Chef,,Chef vs Chef,no
 5052,More Channels,China Travel,DistroTV,name,China Travel,,China Travel,no
 5053,More Channels,Chip & Jo: Feels Like Home,Vizio WatchFree+,name,Chip & Jo: Feels Like Home,,Chip & Jo: Feels Like Home,no
@@ -1398,7 +1398,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5061,More Channels,Craftsy TV,TCL tv+,name,Craftsy TV -TCL,,Craftsy TV,no
 5062,More Channels,Daystar Español,DistroTV,name,Daystar Español,,Daystar Español,no
 5063,More Channels,Daystar TV,DistroTV,name,Daystar TV,,Daystar TV,no
-5064,Entertainment,DECLASSIFIED,Local Now,name,DECLASSIFIED,,DECLASSIFIED,yes
+5064,Documentary & Science,DECLASSIFIED,Local Now,name,DECLASSIFIED,,DECLASSIFIED,yes
 5065,Lifestyle & Reality,Delicious Eats,Vizio WatchFree+,name,Delicious Eats,,Delicious Eats,no
 5066,News,Denver 7,Vizio WatchFree+,name,Denver 7,,Denver 7,yes
 5067,More Channels,DFB Play,FreeLiveSports,name,DFB Play,,DFB Play,no
@@ -1407,9 +1407,9 @@ number,group,name,service,match,key,mychannels,original_name,include
 5070,Documentary & Science,Docsville,TCL tv+,name,Docsville -TCL,,Docsville,yes
 5071,Lifestyle & Reality,Dont tell the Bride,TCL tv+,name,Dont tell the Bride -TCL,,Dont tell the Bride,yes
 5072,Entertainment,Dungeon TV,DistroTV,name,Dungeon TV,,Dungeon TV,yes
-5073,Entertainment,eClutch Access,FreeLiveSports,name,eClutch Access,,eClutch Access,yes
+5073,Sports,eClutch Access,FreeLiveSports,name,eClutch Access,,eClutch Access,yes
 5074,Entertainment,Emotional,TCL tv+,name,Emotional -TCL,,Emotional,yes
-5075,Entertainment,Escape TV,FreeLiveSports,name,Escape TV,,Escape TV,yes
+5075,Lifestyle & Reality,Escape TV,FreeLiveSports,name,Escape TV,,Escape TV,yes
 5076,Sports,Eurovision Sport,FreeLiveSports,name,Eurovision Sport,,Eurovision Sport,no
 5077,More Channels,Expedientes Sobrenaturales,Local Now,name,Expedientes Sobrenaturales,,Expedientes Sobrenaturales,no
 5078,Sci-Fi & Fantasy,FilmRise Sci-Fi,Vizio WatchFree+,name,FilmRise Sci-Fi,,FilmRise Sci-Fi,yes
@@ -1453,7 +1453,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5116,Movies,Freemovies Plus,TCL tv+,name,Freemovies Plus -TCL (Geo),,Freemovies Plus (Geo),no
 5117,More Channels,FreeTV Drama,Vizio WatchFree+,name,FreeTV Drama,,FreeTV Drama,no
 5118,More Channels,Frequence Novelas,TCL tv+,name,Frequence Novelas -TCL (Geo),,Frequence Novelas (Geo),no
-5119,Entertainment,Frightflix,DistroTV,name,Frightflix,,Frightflix,yes
+5119,Movies,Frightflix,DistroTV,name,Frightflix,,Frightflix,yes
 5120,Entertainment,Futcrunch,Vizio WatchFree+,name,Futcrunch,,Futcrunch,no
 5121,Entertainment,Galxy TV,DistroTV,name,Galxy TV,,Galxy TV,yes
 5122,More Channels,GCTV,FreeLiveSports,name,GCTV,,GCTV,no
@@ -1469,14 +1469,14 @@ number,group,name,service,match,key,mychannels,original_name,include
 5132,Crime & Mystery,Homicide,TCL tv+,name,Homicide -TCL,,Homicide,yes
 5133,Sports,HOOP TV,FreeLiveSports,name,HOOP TV,,HOOP TV,yes
 5134,Sports,HorizonSports,FreeLiveSports,name,HorizonSports,,HorizonSports,yes
-5135,Entertainment,Horse & Country,FreeLiveSports,name,Horse & Country,,Horse & Country,yes
-5136,Entertainment,Horse TV,FreeLiveSports,name,Horse TV,,Horse TV,yes
-5137,Entertainment,House,Vizio WatchFree+,name,House,,House,yes
+5135,Lifestyle & Reality,Horse & Country,FreeLiveSports,name,Horse & Country,,Horse & Country,yes
+5136,Lifestyle & Reality,Horse TV,FreeLiveSports,name,Horse TV,,Horse TV,yes
+5137,Lifestyle & Reality,House,Vizio WatchFree+,name,House,,House,yes
 5138,Lifestyle & Reality,Hunt Fish TV,FreeLiveSports,name,Hunt Fish TV,,Hunt Fish TV,yes
 5139,Crime & Mystery,I (Almost) Got Away With It,Vizio WatchFree+,name,I (Almost) Got Away With It,,I (Almost) Got Away With It,yes
 5140,News,Idaho News 6,Vizio WatchFree+,name,Idaho News 6,,Idaho News 6,yes
 5141,Sports,Inside Arm Wrestling,FreeLiveSports,name,Inside Arm Wrestling,,Inside Arm Wrestling,yes
-5142,Entertainment,InTrouble,FreeLiveSports,name,InTrouble,,InTrouble,yes
+5142,Sports,InTrouble,FreeLiveSports,name,InTrouble,,InTrouble,yes
 5143,More Channels,JP News,TCL tv+,name,JP News -TCL (Geo),,JP News (Geo),no
 5144,More Channels,Kanal D Drama,TCL tv+,name,Kanal D Drama -TCL,,Kanal D Drama,no
 5145,News,KATC TV3,Vizio WatchFree+,name,KATC TV3,,KATC TV3,yes
@@ -1507,20 +1507,20 @@ number,group,name,service,match,key,mychannels,original_name,include
 5170,More Channels,Love the Planet C10 not identified,TCL tv+,name,Love the Planet C10 not identified -TCL (Geo),,Love the Planet C10 not identified (Geo),no
 5171,More Channels,Love the Planet C11 not identified,TCL tv+,name,Love the Planet C11 not identified -TCL (Geo),,Love the Planet C11 not identified (Geo),no
 5172,More Channels,Love the Planet Spanish,TCL tv+,name,Love the Planet Spanish -TCL (Geo),,Love the Planet Spanish (Geo),no
-5173,Entertainment,Love Thy Neighbor,Vizio WatchFree+,name,Love Thy Neighbor,,Love Thy Neighbor,yes
+5173,Comedy & Classic TV,Love Thy Neighbor,Vizio WatchFree+,name,Love Thy Neighbor,,Love Thy Neighbor,yes
 5174,More Channels,Lovenature Spanish,TCL tv+,name,Lovenature Spanish -TCL (Geo),,Lovenature Spanish (Geo),no
-5175,Entertainment,Lovewine,TCL tv+,name,Lovewine -TCL (Geo),,Lovewine (Geo),yes
+5175,Lifestyle & Reality,Lovewine,TCL tv+,name,Lovewine -TCL (Geo),,Lovewine (Geo),yes
 5176,Documentary & Science,Magellan TV Now,TCL tv+,name,Magellan TV Now -TCL (Geo),,Magellan TV Now (Geo),yes
 5177,More Channels,Mansa Mix,TCL tv+,name,Mansa Mix -TCL,,Mansa Mix,no
 5178,More Channels,Masterchef Brazil,TCL tv+,name,Masterchef Brazil -TCL (Geo),,Masterchef Brazil (Geo),no
 5179,More Channels,Masterchef Mexico,TCL tv+,name,Masterchef Mexico -TCL,,Masterchef Mexico,no
 5180,More Channels,Mav TV Brasil,TCL tv+,name,Mav TV Brasil -TCL (Geo),,Mav TV Brasil (Geo),no
-5181,Entertainment,Mav TV Select,TCL tv+,name,Mav TV Select -TCL (Geo),,Mav TV Select (Geo),yes
+5181,Sports,Mav TV Select,TCL tv+,name,Mav TV Select -TCL (Geo),,Mav TV Select (Geo),yes
 5182,More Channels,Mav TV Select N.A,TCL tv+,name,Mav TV Select N.A -TCL (Geo),,Mav TV Select N.A (Geo),no
 5183,Entertainment,MHZ,TCL tv+,name,MHZ -TCL,,MHZ,no
 5184,More Channels,Mi Miedo Canal,Roku Channel,name,Mi Miedo Canal,,Mi Miedo Canal,no
 5185,More Channels,Miramax Movies,TCL tv+,name,Miramax Movies -TCL,,Miramax Movies,no
-5186,Entertainment,Moconomy .US,TCL tv+,name,Moconomy .US -TCL,,Moconomy .US,yes
+5186,Lifestyle & Reality,Moconomy .US,TCL tv+,name,Moconomy .US -TCL,,Moconomy .US,yes
 5187,Sports,MotorRacing,FreeLiveSports,name,MotorRacing,,MotorRacing,yes
 5188,Lifestyle & Reality,Motorvision,TCL tv+,name,Motorvision -TCL,,Motorvision,yes
 5189,Movies,MovieDome Family,TCL tv+,name,MovieDome Family -TCL,,MovieDome Family,yes
@@ -1549,15 +1549,15 @@ number,group,name,service,match,key,mychannels,original_name,include
 5212,Music,Now 70s,TCL tv+,name,Now 70s -TCL,,Now 70s,yes
 5213,Music,Now 80s,TCL tv+,name,Now 80s -TCL,,Now 80s,yes
 5214,Music,Now 90s,TCL tv+,name,Now 90s -TCL,,Now 90s,yes
-5215,Entertainment,Omstars TV,FreeLiveSports,name,Omstars TV,,Omstars TV,yes
+5215,Lifestyle & Reality,Omstars TV,FreeLiveSports,name,Omstars TV,,Omstars TV,yes
 5216,News,One America News,TCL tv+,name,One America News -TCL (Geo),,One America News (Geo),yes
 5217,Entertainment,Out TV Proud,TCL tv+,name,Out TV Proud -TCL (Geo),,Out TV Proud (Geo),yes
-5218,Entertainment,Outdoor Action TV,TCL tv+,name,Outdoor Action TV -TCL,,Outdoor Action TV,yes
+5218,Lifestyle & Reality,Outdoor Action TV,TCL tv+,name,Outdoor Action TV -TCL,,Outdoor Action TV,yes
 5219,Documentary & Science,PBS History,TCL tv+,name,PBS History -TCL,,PBS History,yes
-5220,Entertainment,PBTV,TCL tv+,name,PBTV -TCL (Geo),,PBTV (Geo),yes
+5220,Sports,PBTV,TCL tv+,name,PBTV -TCL (Geo),,PBTV (Geo),yes
 5221,More Channels,Pelimex,TCL tv+,name,Pelimex -TCL,,Pelimex,no
 5222,Lifestyle & Reality,Petclub,TCL tv+,name,Petclub -TCL,,Petclub,yes
-5223,Entertainment,POWERtube TV,FreeLiveSports,name,POWERtube TV,,POWERtube TV,yes
+5223,Sports,POWERtube TV,FreeLiveSports,name,POWERtube TV,,POWERtube TV,yes
 5224,News,Q2 News,Vizio WatchFree+,name,Q2 News,,Q2 News,yes
 5225,More Channels,quiveutgagnerdesmillions,TCL tv+,name,quiveutgagnerdesmillions -TCL (Geo),,quiveutgagnerdesmillions (Geo),no
 5226,Music,Qwest Jazz,TCL tv+,name,Qwest Jazz -TCL,,Qwest Jazz,yes
@@ -1565,16 +1565,16 @@ number,group,name,service,match,key,mychannels,original_name,include
 5228,More Channels,RCN Mas+,TCL tv+,name,RCN Mas+ -TCL,,RCN Mas+,no
 5229,Documentary & Science,Real Wild,TCL tv+,name,Real Wild -TCL,,Real Wild,yes
 5230,More Channels,ROI .US,TCL tv+,name,ROI .US -TCL,,ROI .US,no
-5231,Entertainment,Royalworld Nobility Destinys .US,TCL tv+,name,Royalworld Nobility Destinys .US -TCL,,Royalworld Nobility Destinys .US,yes
+5231,Lifestyle & Reality,Royalworld Nobility Destinys .US,TCL tv+,name,Royalworld Nobility Destinys .US -TCL,,Royalworld Nobility Destinys .US,yes
 5232,Lifestyle & Reality,RVTV,FreeLiveSports,name,RVTV,,RVTV,yes
 5233,More Channels,Sabor Arte 2,TCL tv+,name,Sabor Arte 2 -TCL (Geo),,Sabor Arte 2 (Geo),no
 5234,News,Schwab Network,Vizio WatchFree+,name,Schwab Network,,Schwab Network,yes
 5235,Documentary & Science,Science Is Amazing,Vizio WatchFree+,name,Science Is Amazing,,Science Is Amazing,yes
 5236,Entertainment,Screamin,TCL tv+,name,Screamin -TCL,,Screamin,yes
-5237,Entertainment,Screendreams by Invincible,DistroTV,name,Screendreams by Invincible,,Screendreams by Invincible,yes
+5237,Lifestyle & Reality,Screendreams by Invincible,DistroTV,name,Screendreams by Invincible,,Screendreams by Invincible,yes
 5238,Entertainment,Sensical Gaming,Vizio WatchFree+,name,Sensical Gaming,,Sensical Gaming,no
 5239,More Channels,Shark Tank Latino,Vizio WatchFree+,name,Shark Tank Latino,,Shark Tank Latino,no
-5240,Entertainment,Shockwave,Vizio WatchFree+,name,Shockwave,,Shockwave,yes
+5240,Documentary & Science,Shockwave,Vizio WatchFree+,name,Shockwave,,Shockwave,yes
 5241,More Channels,ShopTV,Vizio WatchFree+,name,ShopTV,,ShopTV,no
 5242,Sports,Slopes TV,DistroTV,name,Slopes TV,,Slopes TV,yes
 5243,More Channels,Smurf TV,DistroTV,name,Smurf TV,,Smurf TV,no
@@ -1597,7 +1597,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5260,More Channels,Telemundo Noticias Suroeste,Xumo,name,Telemundo Noticias Suroeste,,Telemundo Noticias Suroeste,no
 5261,More Channels,Tennis Channel T2,FreeLiveSports,name,Tennis Channel T2,,Tennis Channel T2,no
 5262,Sports,Tennis TV,FreeLiveSports,name,Tennis TV,,Tennis TV,yes
-5263,Entertainment,That Peter Crouch Podcast,FreeLiveSports,name,That Peter Crouch Podcast,,That Peter Crouch Podcast,yes
+5263,Sports,That Peter Crouch Podcast,FreeLiveSports,name,That Peter Crouch Podcast,,That Peter Crouch Podcast,yes
 5264,Music,that's 70s,Local Now,name,that's 70s,,that's 70s,yes
 5265,Music,that's 80s,Local Now,name,that's 80s,,that's 80s,yes
 5266,Music,that's Rock,Local Now,name,that's Rock,,that's Rock,yes
@@ -1625,15 +1625,15 @@ number,group,name,service,match,key,mychannels,original_name,include
 5288,More Channels,TuDiscovery,Local Now,name,TuDiscovery,,TuDiscovery,no
 5289,More Channels,TyC Sports,FreeLiveSports,name,TyC Sports,,TyC Sports,no
 5290,Sports,Unbeaten,TCL tv+,name,Unbeaten -TCL,,Unbeaten,yes
-5291,Entertainment,Unique Lives,Local Now,name,Unique Lives,,Unique Lives,yes
+5291,Lifestyle & Reality,Unique Lives,Local Now,name,Unique Lives,,Unique Lives,yes
 5292,More Channels,United Fight Alliance -AU,TCL tv+,name,United Fight Alliance -AU -TCL,,United Fight Alliance -AU,no
 5293,More Channels,United Fight Alliance -SA,TCL tv+,name,United Fight Alliance -SA -TCL,,United Fight Alliance -SA,no
 5294,Sports,United Fight Alliance .US,TCL tv+,name,United Fight Alliance .US -TCL,,United Fight Alliance .US,yes
-5295,Entertainment,Valuetainment,Vizio WatchFree+,name,Valuetainment,,Valuetainment,yes
+5295,News,Valuetainment,Vizio WatchFree+,name,Valuetainment,,Valuetainment,yes
 5296,Entertainment,Vice: Dark Side Of,Vizio WatchFree+,name,Vice: Dark Side Of,,Vice: Dark Side Of,yes
 5297,Entertainment,Watch Mojo .US,TCL tv+,name,Watch Mojo .US -TCL,,Watch Mojo .US,yes
 5298,Kids & Family,Watchit Kid!,DistroTV,name,Watchit Kid!,,Watchit Kid!,yes
-5299,Entertainment,Watchit Scream!,DistroTV,name,Watchit Scream!,,Watchit Scream!,yes
+5299,Movies,Watchit Scream!,DistroTV,name,Watchit Scream!,,Watchit Scream!,yes
 5300,News,WAVE Now Louisville,Vizio WatchFree+,name,WAVE Now Louisville,,WAVE Now Louisville,yes
 5301,News,WBRC Fox 6 News Birmingham,Vizio WatchFree+,name,WBRC Fox 6 News Birmingham,,WBRC Fox 6 News Birmingham,yes
 5302,More Channels,WBTV News Charlotte,Vizio WatchFree+,name,WBTV News Charlotte,,WBTV News Charlotte,no
