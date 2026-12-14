@@ -45,8 +45,8 @@ number,group,name,service,match,key,mychannels,original_name,include
 146,News,RCN Noticias,Roku Channel,id,a9aae4e62e6fd8e401033cd14ceeaaa2,,RCN Noticias,no
 148,News,Reuters,LG Channels,id,reuters_reuters_US,,Reuters,yes
 149,News,Reuters 60,Xumo,id,99951197,,Reuters 60,yes
-150,News,ROI TV,Local Now,id,LN_6901EB4F-8CD3-468D-B1F6-3001FF467777,,ROI TV,yes
-151,News,Salem News Channel,Xumo,id,99951283,,Salem News Channel,yes
+150,News,ROI TV,Local Now,id,LN_6901EB4F-8CD3-468D-B1F6-3001FF467777,,ROI TV,no
+151,News,Salem News Channel,Xumo,id,99951283,,Salem News Channel,no
 152,News,Scripps News,Roku Channel,id,d3f36d4a35fa5f40a24b96a51556b9b5,,Scripps News,yes
 153,News,Scripps Sports,Xumo,id,99951538,,Scripps Sports Network,yes
 154,News,Sky News,Xumo,id,99951223,,Sky News,yes
@@ -86,8 +86,8 @@ number,group,name,service,match,key,mychannels,original_name,include
 217,Sports,CBS Sports HQ,Xumo,id,99991645,,CBS Sports HQ,yes
 218,Sports,CHGO Sports,Roku Channel,id,b238edf1869657abb47970bc9b7bfce1,,CHGO Sports,yes
 219,Sports,Cindie TV,Roku Channel,id,42f8b22cbf239c576a05fe9a2f2a8233,,Cindie TV,no
-220,Sports,Classic Car Auctions,Plex,id,6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5,,Classic Car Auctions,yes
-221,Sports,Combate Global MMA,Samsung TV Plus,id,US4600006R8,,Combate Global MMA,yes
+220,Sports,Classic Car Auctions,Plex,id,6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5,,Classic Car Auctions,no
+221,Sports,Combate Global MMA,Samsung TV Plus,id,US4600006R8,,Combate Global MMA,no
 222,Sports,Cornhole TV,Local Now,id,LN_6E6E57BD-F5B8-4204-8162-AA89CA95E122,,Cornhole TV,no
 223,Sports,Cowboy+ Sports,Xumo,id,99951557,,Cowboy+ Sports,yes
 224,Sports,Curiosity Motores,Samsung TV Plus,id,US2200003ZN,,Curiosity Motores,no
@@ -95,7 +95,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 226,Sports,DAZN Ringside,Tubi,id,400000024,,DAZN Ringside,yes
 227,Sports,Donut,Samsung TV Plus,id,US17000281T,,Donut,yes
 228,Sports,DP World Tour,Samsung TV Plus,id,US4600010KE,,DP World Tour,no
-229,Sports,DraftKings,Roku Channel,id,5976983fa00953dab911a0ebea932943,,DraftKings,yes
+229,Sports,DraftKings,Roku Channel,id,5976983fa00953dab911a0ebea932943,,DraftKings,no
 230,Sports,El Rey Rebel,Roku Channel,id,31d5929928835b90af7bee669e6dd217,,El Rey Rebel,yes
 231,Sports,Electric Now,Roku Channel,id,15cc44e50d8453e18f21ea37713319c5,,Electric Now,yes
 232,Sports,ESPN8: The Ocho,Samsung TV Plus,id,US34000040T,,ESPN8: The Ocho,yes
@@ -122,7 +122,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 253,Sports,Game & Fish TV,Local Now,id,LN_300BF733-923B-4966-9678-9C4FBDEEF75A,,Game & Fish TV,yes
 254,Sports,German Soccer,LG Channels,id,us-cinedigm_entertainment_corp_germansoccerleague_1,,German Soccer Network,no
 255,Sports,GLORY Kickboxing,Xumo,id,99991278,,GLORY Kickboxing,yes
-256,Sports,Golazo Network,Pluto TV,id,63a0e33a45264d000850ed7e,,Golazo Network,yes
+256,Sports,Golazo Network,Pluto TV,id,63a0e33a45264d000850ed7e,,Golazo Network,no
 257,Sports,GOLFPASS,Xumo,id,99951462,,GOLFPASS,yes
 258,Sports,GoPro TV,Local Now,id,LN_592F6656-8FF0-4226-9365-53D1879F1F09,,GoPro TV,yes
 259,Sports,HBCU Go!,Local Now,id,LN_6F14011F-0ECA-4FB0-848D-A367216723C6,,HBCU Go!,yes
@@ -166,7 +166,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 297,Movies,Pam Grier's Soul Flix,Roku Channel,id,e7b30e2a58409242100d0edd2bfebbfd,,Pam Grier's Soul Flix,yes
 298,Sports,PBR RidePass,Xumo,id,99951388,,PBR RidePass,yes
 299,Sports,PFL,Samsung TV Plus,id,US350000231,,PFL,yes
-300,Sports,PFL MMA,Roku Channel,id,e46ac8cd0299b4c5f1403d999a432561,,PFL MMA,yes
+300,Sports,PFL MMA,Roku Channel,id,e46ac8cd0299b4c5f1403d999a432561,,PFL MMA,no
 301,Sports,PGA TOUR,Xumo,id,99991281,,PGA TOUR,yes
 302,Sports,PHLY Sports,Roku Channel,id,9ec48964d9b9502396f19fcb3a527074,,PHLY Sports,yes
 303,Sports,Pickleball TV,LG Channels,id,pickleball_pkball_US,,Pickleball TV,no
@@ -178,7 +178,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 309,Sports,PowerSports World,Local Now,id,LN_662F6B8A-1762-479D-A542-4A6D78574774,,PowerSports World,yes
 310,Sports,PursuitUp,Xumo,id,99991648,,PursuitUp,yes
 311,Sports,RACER Select,Xumo,id,99951269,,RACER Select,yes
-312,Sports,Real Madrid TV,Xumo,id,99951381,,Real Madrid TV,yes
+312,Sports,Real Madrid TV,Xumo,id,99951381,,Real Madrid TV,no
 313,Sports,Red Bull TV,Roku Channel,id,c5e8a74546771de365652cd053f73351,,Red Bull TV,yes
 314,Sports,Roku Sports,Samsung TV Plus,id,US4500005Z1,,Roku Sports Channel,yes
 315,Sports,RugbyPass TV,Samsung TV Plus,id,US1000004YJ,,RugbyPass TV,yes
@@ -191,7 +191,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 322,Sports,Spike Outdoors,Pluto TV,id,5c393cad2de254456f7ef8c2,,Spike Outdoors,yes
 323,Sports,SPIN,Plex,id,6a1610bebdf296985fd95603-64e4084bb5fc5e016613edd4,,SPIN,yes
 324,Sports,Sports Illustrated,Local Now,id,LN_CC63F1D9-7CF2-41EB-B97D-984C1320E32B,,Sports Illustrated TV,yes
-325,Sports,SPORTSGRID,Roku Channel,id,62f1cd0d4c395a2a8ab72cff688666a0,,SPORTSGRID,yes
+325,Sports,SPORTSGRID,Roku Channel,id,62f1cd0d4c395a2a8ab72cff688666a0,,SPORTSGRID,no
 326,Sports,Stadium,Tubi,id,613763,,Stadium,yes
 327,Sci-Fi & Fantasy,Stargate,Roku Channel,id,11c7c3660c6b6f18a21838fd404a7a1d,,Stargate,yes
 328,Sports,Strongman Champions League,Xumo,id,99951180,,Strongman Champions League,yes
@@ -203,7 +203,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 334,Sports,T2,Samsung TV Plus,id,USBC600001QL,,T2,yes
 335,Sports,Team USA TV,Roku Channel,id,257afd66cee15a1ca2125fc377e87cc2,,Team USA TV,yes
 336,Sports,Tennis Channel 2,Local Now,id,LN_7382296F-97F6-4450-B77B-8FE331FC04F6,,Tennis Channel 2,no
-337,Sports,TennisChannel 2,Xumo,id,99951389,,TennisChannel 2,yes
+337,Sports,TennisChannel 2,Xumo,id,99951389,,TennisChannel 2,no
 338,Sports,Jim Rome Show,Samsung TV Plus,id,US2900014UU,,The Jim Rome Show,yes
 339,Sports,The NBA Channel,Xumo,id,99951383,,The NBA Channel,yes
 340,Sports,TNA Wrestling,Roku Channel,id,6d8659091f745b8b864f438f06c56fae,,TNA Wrestling Channel,yes
@@ -261,7 +261,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 529,Movies,CINEVAULT: Westerns,Tubi,id,673498,,CINEVAULT: Westerns,yes
 530,Movies,Circle,Samsung TV Plus,id,USBA300035FV,,Circle,yes
 531,Movies,Circle Country,Xumo,id,99991131,,Circle Country,yes
-532,Movies,CJ ENM K-Stories,Samsung TV Plus,id,US17000164B,,CJ ENM K-Stories,yes
+532,Movies,CJ ENM K-Stories,Samsung TV Plus,id,US17000164B,,CJ ENM K-Stories,no
 533,Movies,Classic Cinema,Tubi,id,400000069,,Classic Cinema,yes
 534,Sci-Fi & Fantasy,Classic Doctor Who,Xumo,id,99951248,,Classic Doctor Who,yes
 535,Movies,Classic Movie Westerns,Pluto TV,id,61f33318210549000806a530,,Classic Movie Westerns,yes
@@ -276,7 +276,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 544,Movies,Demand Africa,Xumo,id,99991381,,Demand Africa,yes
 545,Movies,Designated Survivor,Xumo,id,99951346,,Designated Survivor,yes
 546,Movies,Dhar Mann TV,Samsung TV Plus,id,US2100005WS,,Dhar Mann TV,yes
-547,Sci-Fi & Fantasy,Doctor Who Classic,Pluto TV,id,5ce4475cd43850831ca91ce7,,Doctor Who Classic,yes
+547,Sci-Fi & Fantasy,Doctor Who Classic,Pluto TV,id,5ce4475cd43850831ca91ce7,,Doctor Who Classic,no
 548,Movies,DOCUMENTARY+,Xumo,id,99991638,,DOCUMENTARY+,yes
 549,Movies,DREAD TV,Plex,id,6a1610bebdf296985fd95603-64a04b8a261d597ce8b4c9ec,,DREAD TV,yes
 550,Movies,Dungeons & Dragons Adventures,Xumo,id,99951440,,Dungeons & Dragons Adventures,yes
@@ -285,7 +285,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 553,Movies,Fear Zone,Samsung TV Plus,id,USBC1300012VK,,Fear Zone,no
 554,Movies,Felicity,Samsung TV Plus,id,US4100029G5,,Felicity,no
 555,Movies,FilmRise Action,Plex,id,6a1610bebdf296985fd95603-66ea0504c24d95b51b7cd189,,FilmRise Action,yes
-556,Movies,FilmRise Anime,Samsung TV Plus,id,US3500004M7,,FilmRise Anime,yes
+556,Movies,FilmRise Anime,Samsung TV Plus,id,US3500004M7,,FilmRise Anime,no
 557,Movies,FilmRise Autopista al Cielo,Roku Channel,id,b602b0edb0cd58a5a5be2b7554166c07,,FilmRise Autopista al Cielo,no
 558,Movies,FilmRise Black TV,Roku Channel,id,885d5897052b53709a83c4947174cd09,,FilmRise Black TV,yes
 559,Movies,FilmRise British,Roku Channel,id,dead0e7a46da533c94c61c8710ef3418,,FilmRise British TV,yes
@@ -335,7 +335,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 603,Movies,MGM Presents: Action,Xumo,id,99951572,,MGM Presents: Action,yes
 604,Movies,MGM Presents: Horror,Xumo,id,99951571,,MGM Presents: Horror,yes
 605,Movies,MGM Presents: Westerns,Xumo,id,99951575,,MGM Presents: Westerns,yes
-606,Movies,MHz Mysteries,Samsung TV Plus,id,USAJ22000130U,,MHz Mysteries,yes
+606,Movies,MHz Mysteries,Samsung TV Plus,id,USAJ22000130U,,MHz Mysteries,no
 607,Movies,Midnight Pulp,Samsung TV Plus,id,USBD700015LK,,Midnight Pulp,yes
 608,Movies,Miramax Movie,Samsung TV Plus,id,US18000163F,,Miramax Movie Channel,yes
 609,Movies,Monsters & Nightmares,Xumo,id,99991399,,Monsters & Nightmares,no
@@ -350,7 +350,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 618,Movies,Mysterious Worlds,Xumo,id,99951398,,Mysterious Worlds,yes
 619,Movies,Nash Bridges,Xumo,id,99951330,,Nash Bridges,yes
 620,Movies,Nashville,Samsung TV Plus,id,US19000072T,,Nashville,no
-621,Movies,NEW KMOVIES,Samsung TV Plus,id,USAJ30000122O,,NEW KMOVIES,yes
+621,Movies,NEW KMOVIES,Samsung TV Plus,id,USAJ30000122O,,NEW KMOVIES,no
 622,Movies,NEW Korean MOVIES & SERIES,Xumo,id,99991386,,NEW Korean MOVIES & SERIES,no
 623,Movies,Old West TV,Local Now,id,LN_233F339E-2A7B-4F3B-8087-FE1D4EC8DC06,,Old West TV,yes
 624,Movies,OuterSphere,Xumo,id,99951250,,OuterSphere by Lionsgate,yes
@@ -360,7 +360,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 628,Movies,Pluto TV Action,Pluto TV,id,561d7d484dc7c8770484914a,,Pluto TV Action,yes
 629,Movies,Pluto TV Action Drama,Pluto TV,id,6a065830853a01a827f6dd65,,Pluto TV Action Drama,yes
 630,Movies,Pluto TV Adventure,Pluto TV,id,69d7ebb726eeec84158e28cb,,Pluto TV Adventure,yes
-631,Movies,Pluto TV Anime Movies,Pluto TV,id,67ed8f7e443f0671bc2b2368,,Pluto TV Anime Movies,yes
+631,Movies,Pluto TV Anime Movies,Pluto TV,id,67ed8f7e443f0671bc2b2368,,Pluto TV Anime Movies,no
 632,Movies,Pluto TV Crime Movies,Pluto TV,id,5f4d8594eb979c0007706de7,,Pluto TV Crime Movies,yes
 633,Movies,Pluto TV Cult Films,Pluto TV,id,5c665db3e6c01b72c4977bc2,,Pluto TV Cult Films,yes
 634,Movies,Pluto TV Drama,Pluto TV,id,5b4e92e4694c027be6ecece1,,Pluto TV Drama,yes
@@ -384,9 +384,9 @@ number,group,name,service,match,key,mychannels,original_name,include
 652,Movies,Scares by Shudder,Roku Channel,id,349e0f0840cf21b888bff327b41a2413,,Scares by Shudder,yes
 653,Movies,Scream Factory TV,Local Now,id,LN_D0DF28EB-0756-4476-80C4-FD05DE2E4E09,,Scream Factory TV,yes
 654,Movies,Screambox TV,Local Now,id,LN_06FFDD3B-A149-4023-8EF8-96685EB19DDE,,Screambox TV,yes
-655,Movies,Series K Edge,Samsung TV Plus,id,US4400006IX,,Series K Edge,yes
-656,Movies,Series K Heart,Samsung TV Plus,id,US4300002FK,,Series K Heart,yes
-657,Movies,Series K Legacy,Samsung TV Plus,id,US440000708,,Series K Legacy,yes
+655,Movies,Series K Edge,Samsung TV Plus,id,US4400006IX,,Series K Edge,no
+656,Movies,Series K Heart,Samsung TV Plus,id,US4300002FK,,Series K Heart,no
+657,Movies,Series K Legacy,Samsung TV Plus,id,US440000708,,Series K Legacy,no
 658,Movies,Shout! Movies,Xumo,id,99951411,,Shout! Movies,yes
 659,Movies,Shout! TV,Local Now,id,LN_BB4BC900-1313-4711-8483-9DB687F4AE5E,,Shout! TV,yes
 660,Movies,SPARK TV,Roku Channel,id,eb1dbd690001553eacdf32d7b155b933,,SPARK TV,yes
@@ -583,7 +583,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1060,Comedy,TV Amor,Roku Channel,id,bdb3cb29453a137748dfaeadae2f9d2b,,TV Amor,no
 1061,Comedy & Classic TV,TV Land Sitcoms,Pluto TV,id,5c2d64ffbdf11b71587184b8,,TV Land Sitcoms,yes
 1062,Comedy & Classic TV,Wild 'N Out,Pluto TV,id,5d48678d34ceb37d3c458a55,,Wild 'N Out,yes
-1063,Comedy & Classic TV,WITZ-Comedy TV,LG Channels,id,us-bec_witz_1,,WITZ-Comedy TV,yes
+1063,Comedy & Classic TV,WITZ-Comedy TV,LG Channels,id,us-bec_witz_1,,WITZ-Comedy TV,no
 1064,Comedy & Classic TV,Comedy TV,Xumo,id,99991105,,Xumo Free Comedy TV,yes
 1100,Comedy & Classic TV,BBC Drama Classics,Xumo,id,99951606,,BBC Drama Classics,yes
 1101,Comedy & Classic TV,BET Classics,Pluto TV,id,60f85644a9493e0007a1f035,,BET Classics,yes
@@ -602,7 +602,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1114,Comedy & Classic TV,Mission Impossible,Pluto TV,id,5f77977bd924d80007eee60c,,Mission Impossible,yes
 1115,Comedy & Classic TV,Murder; She Wrote,Xumo,id,99951239,,Murder; She Wrote,yes
 1116,Comedy & Classic TV,Perry Mason,Pluto TV,id,6197086891ddd4000739941a,,Perry Mason,yes
-1117,Comedy & Classic TV,RetroCrush,Samsung TV Plus,id,USBC36000073J,,RetroCrush,yes
+1117,Comedy & Classic TV,RetroCrush,Samsung TV Plus,id,USBC36000073J,,RetroCrush,no
 1118,Comedy & Classic TV,RiffTrax,Xumo,id,99991106,,RiffTrax,yes
 1119,Music,Stingray Flashback 70s,Samsung TV Plus,id,USBD3500008IJ,,Stingray Flashback 70s,yes
 1120,Music,Stingray Nothin' But 90s,Samsung TV Plus,id,USBD35000149S,,Stingray Nothin' But 90s,yes
@@ -644,7 +644,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1222,Lifestyle & Reality,Car Chase,Local Now,id,LN_5F1970E3-03D3-4762-A920-41FDB7EF71EC,,Car Chase,yes
 1223,Lifestyle & Reality,Caught on Tape,Samsung TV Plus,id,US700007CV,,Caught on Tape,yes
 1224,Lifestyle & Reality,Challenge Accepted,Samsung TV Plus,id,US2100006EH,,Challenge Accepted,yes
-1225,Lifestyle & Reality,CJ ENM K-Reality,Samsung TV Plus,id,USBB2900001P9,,CJ ENM K-Reality,yes
+1225,Lifestyle & Reality,CJ ENM K-Reality,Samsung TV Plus,id,USBB2900001P9,,CJ ENM K-Reality,no
 1226,Reality,Dance Moms,Tubi,id,400000086,,Dance Moms,no
 1227,Lifestyle & Reality,Dance Moms by Lifetime,Xumo,id,99951488,,Dance Moms by Lifetime,yes
 1228,Lifestyle & Reality,DangerTV,Samsung TV Plus,id,USAJ3504708A,,DangerTV,yes
@@ -789,7 +789,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1544,Lifestyle & Reality,Nosey,Roku Channel,id,d216c2141a835cfcbe34a7d1b7d2e078,,Nosey,yes
 1545,Entertainment,Novelísima,Roku Channel,id,b55fbe1ff60e55a688fdaa35dd790083,,Novelísima,no
 1546,Lifestyle & Reality,On Patrol: Live,LG Channels,id,FREQ1287-US,,On Patrol: Live,yes
-1547,Entertainment,Paramount+ Picks,Pluto TV,id,5ff8c708653d080007361b14,,Paramount+ Picks,yes
+1547,Entertainment,Paramount+ Picks,Pluto TV,id,5ff8c708653d080007361b14,,Paramount+ Picks,no
 1548,Entertainment,Penn & Teller: Fool Us,Roku Channel,id,395e5ab16c63e8c58af0680395af35a6,,Penn & Teller: Fool Us,yes
 1549,Entertainment,Pluto TV Pride,Pluto TV,id,69fa3faab9c0f0d444e64de3,,Pluto TV Pride,yes
 1550,Entertainment,Portrait TV,LG Channels,id,portraittv_amg30859c1_us,,Portrait TV,yes
@@ -832,11 +832,11 @@ number,group,name,service,match,key,mychannels,original_name,include
 1616,Kids & Family,Classic Family Feud,Plex,id,6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a,,Classic Family Feud,yes
 1617,Kids & Family,DaystarTV,Xumo,id,99951592,,DaystarTV,no
 1618,Kids & Family,Dora TV,Pluto TV,id,6a70da97a4bf6cded4fdaf53,,Dora TV,yes
-1619,Kids & Family,Dove,Roku Channel,id,d93912b4b21158fd95af2ceb8979c586,,Dove,yes
+1619,Kids & Family,Dove,Roku Channel,id,d93912b4b21158fd95af2ceb8979c586,,Dove,no
 1620,Kids & Family,ducktv,Samsung TV Plus,id,US3400003HI,,ducktv,yes
 1621,Kids & Family,El Reino Infantil,Pluto TV,id,66fedd65d7de140008dccd66,,El Reino Infantil,no
 1622,Kids & Family,Elevation Church,Xumo,id,99951543,,Elevation Church Network,no
-1623,Kids & Family,Fairground AI TV,Roku Channel,id,b484db42f3d31b6dc2f604d453c694a0,,Fairground AI TV,yes
+1623,Kids & Family,Fairground AI TV,Roku Channel,id,b484db42f3d31b6dc2f604d453c694a0,,Fairground AI TV,no
 1624,Kids & Family,FAITHOPE,Xumo,id,99951189,,FAITHOPE,no
 1625,Kids & Family,Family Affair,Xumo,id,99951146,,Family Affair Channel,yes
 1626,Kids & Family,Family Feud,Xumo,id,99991232,,Family Feud,yes
@@ -844,7 +844,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1628,Kids & Family,Family Ties,Pluto TV,id,5f77939a630f530007dde654,,Family Ties,yes
 1629,Kids & Family,Family Unscripted,Tubi,id,715948,,Family Unscripted,yes
 1630,Kids & Family,Forever Kids,Pluto TV,id,56171fafada51f8004c4b40f,,Forever Kids,yes
-1631,Kids & Family,GaitherTV FAST,Xumo,id,99951524,,GaitherTV FAST,yes
+1631,Kids & Family,GaitherTV FAST,Xumo,id,99951524,,GaitherTV FAST,no
 1632,Kids & Family,Garfield,Roku Channel,id,c389cec44375fbb8881a2657daedf637,,Garfield,no
 1633,Kids & Family,Garfield & Friends,Pluto TV,id,60faf9ddfcc1f200070a5932,,Garfield and Friends,yes
 1634,Kids & Family,Go Go Gadget!,Pluto TV,id,667f3852efa2a10008e1e514,,Go Go Gadget!,yes
@@ -853,9 +853,9 @@ number,group,name,service,match,key,mychannels,original_name,include
 1637,Kids & Family,Hot Wheels Action,Samsung TV Plus,id,US2900013AY,,Hot Wheels Action,yes
 1638,Kids & Family,iCarly TV,Pluto TV,id,6450209d939a5900084dba1d,,iCarly TV,yes
 1639,Kids & Family,Impact Gospel,Xumo,id,99951434,,Impact Gospel,no
-1640,Kids & Family,In Touch + Network,Xumo,id,99951481,,In Touch + Network,yes
+1640,Kids & Family,In Touch + Network,Xumo,id,99951481,,In Touch + Network,no
 1641,Kids & Family,Jewish Life TV,Xumo,id,99951141,,Jewish Life TV,no
-1642,Kids & Family,JLTV,Local Now,id,LN_3BB1C077-3B27-4172-A3BB-BE577D88A3D0,,JLTV,yes
+1642,Kids & Family,JLTV,Local Now,id,LN_3BB1C077-3B27-4172-A3BB-BE577D88A3D0,,JLTV,no
 1643,Kids & Family,Joel Osteen,Roku Channel,id,e35e1503bdf85e0fbb406b4663137473,,Joel Osteen Network,no
 1644,Kids & Family,Johnny Test,Samsung TV Plus,id,US2000024KD,,Johnny Test,yes
 1645,Kids & Family,Kartoon Channel!,Tubi,id,400000033,,Kartoon Channel!,yes
@@ -882,7 +882,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1666,Kids & Family,Pokémon,Pluto TV,id,6675c7868768aa0008d7f1c7,,Pokémon,yes
 1667,Kids & Family,Pokémon en español,Pluto TV,id,69e6be40fde57cd5ba562b29,,Pokémon en español,no
 1668,Kids & Family,Power Rangers,Xumo,id,99951441,,Power Rangers,yes
-1669,Kids & Family,Pure Flix TV,Xumo,id,99951407,,Pure Flix TV,yes
+1669,Kids & Family,Pure Flix TV,Xumo,id,99951407,,Pure Flix TV,no
 1670,Kids & Family,Rainbow Rangers,Xumo,id,99991283,,Rainbow Rangers,yes
 1671,Kids & Family,Rainbow Ruby,Samsung TV Plus,id,USBD3300015BY,,Rainbow Ruby,yes
 1672,Kids & Family,Rev and Roll,Samsung TV Plus,id,USBD3300016AK,,Rev and Roll,yes
@@ -894,7 +894,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1678,Kids & Family,Slugterra,Samsung TV Plus,id,USBD33000180S,,Slugterra,yes
 1679,Kids & Family,Sonic The Hedgehog,Roku Channel,id,498b53f6f63455bbba27754ceb5fcefc,,Sonic The Hedgehog,yes
 1680,Kids & Family,Sonic TV,Plex,id,6a1610bebdf296985fd95603-62ba4aaff663580a7238f327,,Sonic TV,yes
-1681,Kids & Family,SparkTV: Light & Love,Xumo,id,99951528,,SparkTV: Light & Love,yes
+1681,Kids & Family,SparkTV: Light & Love,Xumo,id,99951528,,SparkTV: Light & Love,no
 1682,Kids & Family,Strawberry Shortcake,Samsung TV Plus,id,USBC4400012QS,,Strawberry Shortcake,yes
 1683,Kids & Family,Strawberry Shortcake & Friends,Pluto TV,id,667f393836a2f90008fd17c0,,Strawberry Shortcake and Friends,yes
 1684,Kids & Family,Super Mario Brothers,Roku Channel,id,a3c405bfca9b525983054aa761b10dfb,,Super Mario Brothers,yes
@@ -905,7 +905,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1689,Kids & Family,Toon Goggles,Xumo,id,99991268,,Toon Goggles,yes
 1690,Kids & Family,TOTALLY TURTLES,Pluto TV,id,5d0c16d686454ead733d08f8,,TOTALLY TURTLES,yes
 1691,Kids & Family,Transformers,Xumo,id,99951443,,Transformers,yes
-1692,Kids & Family,Trinity Broadcast,Xumo,id,99991708,,Trinity Broadcast Network,yes
+1692,Kids & Family,Trinity Broadcast,Xumo,id,99991708,,Trinity Broadcast Network,no
 1693,Kids & Family,Kids TV,Xumo,id,99991107,,Xumo Free Kids TV,yes
 1694,Kids & Family,ZooMoo,Samsung TV Plus,id,USBC2400019EF,,ZooMoo,yes
 1800,Science & History,Astro Ciencia,Roku Channel,id,3ee48530e00e0abe8eb40c71fc819aa0,,Astro Ciencia,no
@@ -997,7 +997,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1916,Lifestyle & Reality,BuzzFeed Tasty,Samsung TV Plus,id,US2600021HU,,BuzzFeed Tasty,yes
 1917,Lifestyle & Reality,Chef vs Chef,Pluto TV,id,68bb16a500a2f063fdf89f8c,,Chef vs Chef by Food Network,yes
 1918,Lifestyle & Reality,Chip & Jo: Feels Like Home by Magnolia,Pluto TV,id,68bb16e7f89c82a68bcc4397,,Chip & Jo: Feels Like Home by Magnolia Network,yes
-1919,Lifestyle & Reality,CJ ENM K-Food & Travel,Samsung TV Plus,id,US17000186W,,CJ ENM K-Food & Travel,yes
+1919,Lifestyle & Reality,CJ ENM K-Food & Travel,Samsung TV Plus,id,US17000186W,,CJ ENM K-Food & Travel,no
 1920,Lifestyle & Reality,Come Dine With Me,Xumo,id,99951451,,Come Dine With Me,yes
 1921,Lifestyle & Reality,Cook's Country,Xumo,id,99951323,,Cook's Country,yes
 1922,Lifestyle & Reality,CraftsyTV,Xumo,id,99951210,,CraftsyTV,yes
@@ -1031,7 +1031,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1950,Lifestyle & Reality,Majordomo TV with David Chang,LG Channels,id,us-lg_majordomo_media_channel_dc,,Majordomo TV with David Chang,yes
 1951,Lifestyle & Reality,Million Dollar Dream Home,Samsung TV Plus,id,US300067FX,,Million Dollar Dream Home,yes
 1952,Lifestyle & Reality,Million Dollar Listing Vault,Xumo,id,99951237,,Million Dollar Listing Vault,yes
-1953,Lifestyle & Reality,NEW KFOOD,Plex,id,6a1610bebdf296985fd95603-68b9f5a3d60e5dd29263c7ac,,NEW KFOOD,yes
+1953,Lifestyle & Reality,NEW KFOOD,Plex,id,6a1610bebdf296985fd95603-68b9f5a3d60e5dd29263c7ac,,NEW KFOOD,no
 1954,Lifestyle & Reality,No Reservations,Pluto TV,id,66ff0cf663292d0008320cf8,,No Reservations,yes
 1955,Lifestyle & Reality,PBS Food,Xumo,id,99951588,,PBS Food,yes
 1956,Lifestyle & Reality,PBS Travel,Xumo,id,99951587,,PBS Travel,yes
@@ -1075,7 +1075,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 1994,Lifestyle & Reality,Food TV,Xumo,id,9995117,,Xumo Free Food TV,yes
 1995,Lifestyle & Reality,Travel & Lifestyle,Xumo,id,99991111,,Xumo Free Travel & Lifestyle TV,yes
 2100,Music,Alternative,Plex,id,6a1610bebdf296985fd95603-62efbb8652f7d73061eec498,,Alternative,yes
-2101,Music,CJ ENM K-POP,Samsung TV Plus,id,US39000038W,,CJ ENM K-POP,yes
+2101,Music,CJ ENM K-POP,Samsung TV Plus,id,US39000038W,,CJ ENM K-POP,no
 2102,Music,Classic Rock,Plex,id,6a1610bebdf296985fd95603-61aaa0cc784a2161d3caf7ff,,Classic Rock,yes
 2103,Music,Classica,Pluto TV,id,5f779951372da90007fd45e8,,Classica,no
 2104,Music,CMT Equal Play,Pluto TV,id,5f68f53eb1e5800007390bf8,,CMT Equal Play,yes
@@ -1093,7 +1093,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 2116,Music,MTV Biggest Pop,Pluto TV,id,5d14fd1a252d35decbc4080c,,MTV Biggest Pop,yes
 2117,Music,MTV Pluto TV,Pluto TV,id,5ca672f515a62078d2ec0ad2,,MTV Pluto TV,yes
 2118,Music,MTV Spankin' New,Pluto TV,id,5d14fdb8ca91eedee1633117,,MTV Spankin' New,yes
-2119,Music,NEW KPOP,Samsung TV Plus,id,USAJ3000013FJ,,NEW KPOP,yes
+2119,Music,NEW KPOP,Samsung TV Plus,id,USAJ3000013FJ,,NEW KPOP,no
 2120,Music,Pop Adult,Plex,id,6a1610bebdf296985fd95603-62ee7992271f393d2d9f709c,,Pop Adult,yes
 2121,Music,Pulse,Plex,id,6a1610bebdf296985fd95603-6aa775d577a95da9cd6a3006,,Pulse,yes
 2122,Music,Qello Concerts,Pluto TV,id,696998915a0ae9e1b563f0c6,,Qello Concerts,yes
@@ -1121,12 +1121,12 @@ number,group,name,service,match,key,mychannels,original_name,include
 2144,Music,Stingray Soft Hits,Samsung TV Plus,id,US4700007GV,,Stingray Soft Hits,yes
 2145,Music,Stingray Soul Storm,LG Channels,id,Stingray134ADS,,Stingray Soul Storm,yes
 2146,Music,Stingray Stargaze,Roku Channel,id,8b564fb868f8f1d49a1986123724ef18,,Stingray Stargaze,yes
-2147,Music,Stingray Today's K-Pop,Samsung TV Plus,id,USBD3500016NH,,Stingray Today's K-Pop,yes
+2147,Music,Stingray Today's K-Pop,Samsung TV Plus,id,USBD3500016NH,,Stingray Today's K-Pop,no
 2148,Music,Stingray Zen Life,Roku Channel,id,79876f8f79d0394ba8982259393e5e32,,Stingray Zen Life,yes
 2149,Music,Super Simple Songs,Roku Channel,id,9aff620ece2457a3a7572886ecae0495,,Super Simple Songs,yes
 2150,Music,The Country,LG Channels,id,thecountrynetworkus_cinetcnus_US,,The Country Network,yes
 2151,Music,TikTok Radio,Roku Channel,id,8e04e4c0e2cd5fe49b087a6ce5fd0d91,,TikTok Radio,yes
-2152,Music,TRACE Brazuca,Plex,id,6a1610bebdf296985fd95603-6329474265c8569187176338,,TRACE Brazuca,yes
+2152,Music,TRACE Brazuca,Plex,id,6a1610bebdf296985fd95603-6329474265c8569187176338,,TRACE Brazuca,no
 2153,Music,TRACE Urban,Plex,id,6a1610bebdf296985fd95603-6322658be67cf9cd9011fcda,,TRACE Urban,yes
 2154,Music,VEEPS Concert Pass,LG Channels,id,us-answer_media_veepsconcertpass_1,,VEEPS Concert Pass,yes
 2155,Music,Vevo 2010s,Samsung TV Plus,id,USBD120002431,,Vevo 2010s,yes
@@ -1363,7 +1363,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5026,Movies,Artflix .US,TCL tv+,name,Artflix .US -TCL,,Artflix .US,yes
 5027,Lifestyle & Reality,Awe,TCL tv+,name,Awe -TCL,,Awe,yes
 5028,Lifestyle & Reality,Awe Plus,TCL tv+,name,Awe Plus -TCL,,Awe Plus,yes
-5029,Sports,AYM Sports,FreeLiveSports,name,AYM Sports,,AYM Sports,yes
+5029,Sports,AYM Sports,FreeLiveSports,name,AYM Sports,,AYM Sports,no
 5030,Entertainment,Backstage,TCL tv+,name,Backstage -TCL (Geo),,Backstage (Geo),yes
 5031,More Channels,Balle Balle,TCL tv+,name,Balle Balle -TCL,,Balle Balle,no
 5032,More Channels,beIN Sports Xtra en Espanol,FreeLiveSports,name,beIN Sports Xtra en Espanol,,beIN Sports Xtra en Espanol,no
@@ -1499,7 +1499,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5162,More Channels,Les secrets denos regions,TCL tv+,name,Les secrets denos regions -TCL (Geo),,Les secrets denos regions (Geo),no
 5163,More Channels,Lesanges,TCL tv+,name,Lesanges -TCL (Geo),,Lesanges (Geo),no
 5164,News,LEX 18 News,Vizio WatchFree+,name,LEX 18 News,,LEX 18 News,yes
-5165,News,Local Now,Vizio WatchFree+,name,Local Now,,Local Now,yes
+5165,News,Local Now,Vizio WatchFree+,name,Local Now,,Local Now,no
 5166,News,Local Now NYC,Local Now,name,Local Now NYC,,Local Now NYC,yes
 5167,Crime & Mystery,Love Kills,Vizio WatchFree+,name,Love Kills,,Love Kills,yes
 5168,More Channels,Love Nature en Español,Vizio WatchFree+,name,Love Nature en Español,,Love Nature en Español,no
@@ -1624,7 +1624,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5287,More Channels,True Crime Now C9 not fully identified,TCL tv+,name,True Crime Now C9 not fully identified -TCL (Geo),,True Crime Now C9 not fully identified (Geo),no
 5288,More Channels,TuDiscovery,Local Now,name,TuDiscovery,,TuDiscovery,no
 5289,More Channels,TyC Sports,FreeLiveSports,name,TyC Sports,,TyC Sports,no
-5290,Sports,Unbeaten,TCL tv+,name,Unbeaten -TCL,,Unbeaten,yes
+5290,Sports,Unbeaten,TCL tv+,name,Unbeaten -TCL,,Unbeaten,no
 5291,Lifestyle & Reality,Unique Lives,Local Now,name,Unique Lives,,Unique Lives,yes
 5292,More Channels,United Fight Alliance -AU,TCL tv+,name,United Fight Alliance -AU -TCL,,United Fight Alliance -AU,no
 5293,More Channels,United Fight Alliance -SA,TCL tv+,name,United Fight Alliance -SA -TCL,,United Fight Alliance -SA,no
@@ -1643,7 +1643,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5306,More Channels,Wedo Big Stories German subtitles,TCL tv+,name,Wedo Big Stories German subtitles -TCL,,Wedo Big Stories German subtitles,no
 5307,More Channels,Wedo Big Stories Italian subtitles,TCL tv+,name,Wedo Big Stories Italian subtitles -TCL,,Wedo Big Stories Italian subtitles,no
 5308,More Channels,Wedo Big Stories Spanish subtitles,TCL tv+,name,Wedo Big Stories Spanish subtitles -TCL,,Wedo Big Stories Spanish subtitles,no
-5309,Movies,Wedo Movies,TCL tv+,name,Wedo Movies -TCL,,Wedo Movies,yes
+5309,Movies,Wedo Movies,TCL tv+,name,Wedo Movies -TCL,,Wedo Movies,no
 5310,More Channels,Wedo Movies French subtitles,TCL tv+,name,Wedo Movies French subtitles -TCL,,Wedo Movies French subtitles,no
 5311,More Channels,Wedo Movies German,TCL tv+,name,Wedo Movies German -TCL,,Wedo Movies German,no
 5312,More Channels,Wedo TV Amor Spanish,TCL tv+,name,Wedo TV Amor Spanish -TCL,,Wedo TV Amor Spanish,no
@@ -1698,7 +1698,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 7023,Sports,Eurovision Sport (UK),Samsung TV Plus UK,id,GB3800003OS,,Eurovision Sport,yes
 7024,Sports,Golf Life (UK),Samsung TV Plus UK,id,GB1500003S4,,Golf Life,yes
 7025,Movies,British Screen Classics (UK),Pluto TV UK,id,65031534d545e9000881ed10,,British Screen Classics,yes
-7026,Movies,Curzon (UK),Pluto TV UK,id,68b5a7b69ac85c428f54c441,,Curzon,yes
+7026,Movies,Curzon (UK),Pluto TV UK,id,68b5a7b69ac85c428f54c441,,Curzon,no
 7028,Movies,Pluto TV Movies (UK),Pluto TV UK,id,5ad8d3a31b95267e225e4e09,,Pluto TV Movies,yes
 7035,Documentary & Science,Pluto TV Space (UK),Pluto TV UK,id,5dbc2f98777f2e0009934ae7,,Pluto TV Space,yes
 7036,Documentary & Science,Pluto TV Animals (UK),Pluto TV UK,id,5ddf8ea0d000120009bcad83,,Pluto TV Animals,yes
