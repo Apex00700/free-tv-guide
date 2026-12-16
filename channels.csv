@@ -72,7 +72,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 203,Sports,AWSN,Pluto TV,id,682e43b21295f98347710917,,AWSN,yes
 204,Sports,Azteca Deportes Network LITE 3,Roku Channel,id,04be54c79d1f55d0909e684f64f9fb57,,Azteca Deportes Network LITE 3,no
 205,Sports,Bassmaster,Roku Channel,id,9210a8fbeab66e9d1ce20c187804ee7d,,Bassmaster,yes
-206,Entertainment,Baywatch,Roku Channel,id,ab47c5037be851e6a929a4d09daafeac,,Baywatch,yes
+206,Entertainment · Drama & Series,Baywatch,Roku Channel,id,ab47c5037be851e6a929a4d09daafeac,,Baywatch,yes
 207,Sports,beIN SPORTS XTRA,Xumo,id,99991387,,beIN SPORTS XTRA,yes
 208,Sports,beIN SPORTS XTRA en Español,Xumo,id,99991785,,beIN SPORTS XTRA en Español,no
 209,Sports,Bellator MMA,Pluto TV,id,5ebc8688f3697d00072f7cf8,,Bellator MMA,yes
@@ -129,7 +129,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 260,Sports,HBO Boxing,Xumo,id,99951469,,HBO Boxing,yes
 261,Lifestyle & Reality,Highway Thru Hell,Roku Channel,id,0b8a86b44ef0780c3b3226a63be07e0f,,Highway Thru Hell,yes
 262,Sports,Hong Kong Fight Club,Plex,id,6a1610bebdf296985fd95603-687e47c33f6f86f29359b2c7,,Hong Kong Fight Club,yes
-263,Entertainment,In The Heat of the Night,Roku Channel,id,108bd1c824eaca47592ec02c00f0a18a,,In The Heat of the Night,yes
+263,Entertainment · Drama & Series,In The Heat of the Night,Roku Channel,id,108bd1c824eaca47592ec02c00f0a18a,,In The Heat of the Night,yes
 264,Sports,ITV Deportes,LG Channels,id,itvdeportes_itvdep_US,,ITV Deportes,no
 265,Sports,Jesser,Tubi,id,400000296,,Jesser,yes
 266,Movies,Lionsgate Network,Roku Channel,id,94414bbf0f694f521a8f5fea5ca4e1f6,,Lionsgate Network,yes
@@ -224,11 +224,11 @@ number,group,name,service,match,key,mychannels,original_name,include
 355,Sports,World Billiards TV,Plex,id,6a1610bebdf296985fd95603-68b9f334fc12601028c5651e,,World Billiards TV,yes
 356,Sports,World Poker Tour,Xumo,id,99991317,,World Poker Tour,yes
 357,Sports,World Surf League,Local Now,id,LN_49FEA0F7-7177-48B1-A3B2-46FE867C214F,,World Surf League,yes
-358,Entertainment,Xena,Roku Channel,id,302d8d86738c0ab83d0ca3a5e2df3492,,Xena,yes
+358,Entertainment · Drama & Series,Xena,Roku Channel,id,302d8d86738c0ab83d0ca3a5e2df3492,,Xena,yes
 359,Sports,Xtreme Outdoor,Xumo,id,99951554,,Xtreme Outdoor by History,yes
 360,Sports,Xtreme Outdoor Presented,Samsung TV Plus,id,USAK3508706A,,Xtreme Outdoor Presented by HISTORY,no
 361,Sports,Yahoo! Sports,Samsung TV Plus,id,US3200012O8,,Yahoo! Sports Network,yes
-362,Entertainment,Z Nation,Roku Channel,id,f99fa811e587e924c1aeebfe3d7f575f,,Z Nation,yes
+362,Entertainment · Drama & Series,Z Nation,Roku Channel,id,f99fa811e587e924c1aeebfe3d7f575f,,Z Nation,yes
 500,Movies,00s Replay,Pluto TV,id,62ba60f059624e000781c436,,00s Replay,yes
 501,Movies,21 Jump Street,Samsung TV Plus,id,USBB320000397,,21 Jump Street,yes
 502,Movies,24 Hour Free Movies,Plex,id,6a1610bebdf296985fd95603-5fd115bab7ef8d002dcf181d,,24 Hour Free Movies,yes
@@ -319,8 +319,8 @@ number,group,name,service,match,key,mychannels,original_name,include
 587,Movies,Horror by ALTER,Tubi,id,692051,,Horror by ALTER,yes
 588,Movies,Horror Machine,Local Now,id,LN_79549FA0-4EBE-48C3-957F-037BA02E827F,,Horror Machine,yes
 589,Movies,Horror Stories,Plex,id,6a1610bebdf296985fd95603-66b136d2a9ef8c41ec0841ae,,Horror Stories,yes
-590,Entertainment,ION,Xumo,id,99951158,,ION,yes
-591,Entertainment,ION Plus,Xumo,id,9999614,,ION Plus,yes
+590,Entertainment · Drama & Series,ION,Xumo,id,99951158,,ION,yes
+591,Entertainment · Drama & Series,ION Plus,Xumo,id,9999614,,ION Plus,yes
 592,Movies,ITN’s CreatureVerse,Xumo,id,99951593,,ITN’s CreatureVerse,yes
 593,Movies,KOCOWA K-Drama,Xumo,id,99991348,,KOCOWA K-Drama,no
 594,Movies,Kung Fu Movies,Local Now,id,LN_7DB404D9-5CF0-414C-9A60-A05839756563,,Kung Fu Movies,yes
@@ -429,25 +429,25 @@ number,group,name,service,match,key,mychannels,original_name,include
 697,Movies,Action & Drama TV,Xumo,id,99991784,,Xumo Free Action & Drama TV,yes
 698,Movies,Xumo Her Movies,Roku Channel,id,b953c51bbdf5866b3816740c3da7c124,,Xumo Her Movies,yes
 800,Drama,Asian Drama,Plex,id,6a1610bebdf296985fd95603-685f27cca7111a932d28f1ae,,Asian Drama,no
-801,Entertainment,BET x Tyler Perry Drama,Pluto TV,id,666b38a5efa2a10008b15b3a,,BET x Tyler Perry Drama,yes
-802,Entertainment,Beverly Hills 90210,Pluto TV,id,5f4d83e0a382c00007bc02e7,,Beverly Hills 90210,yes
-803,Entertainment,Blue Bloods,Pluto TV,id,61b3b8c645b45d0007a9bb8d,,Blue Bloods,yes
+801,Entertainment · Drama & Series,BET x Tyler Perry Drama,Pluto TV,id,666b38a5efa2a10008b15b3a,,BET x Tyler Perry Drama,yes
+802,Entertainment · Drama & Series,Beverly Hills 90210,Pluto TV,id,5f4d83e0a382c00007bc02e7,,Beverly Hills 90210,yes
+803,Entertainment · Drama & Series,Blue Bloods,Pluto TV,id,61b3b8c645b45d0007a9bb8d,,Blue Bloods,yes
 804,Drama,Canela.TV Narco-Drama,Roku Channel,id,3bc1756db0ef525b9cab86edcd426c55,,Canela.TV Narco-Drama,no
-805,Entertainment,Criminal Minds,Pluto TV,id,65653817c917a5000844bc30,,Criminal Minds,yes
-806,Entertainment,Ebony TV Drama,Pluto TV,id,6675c713fc3a46000863dde7,,Ebony TV Drama,yes
-807,Entertainment,Feel Good Drama,Pluto TV,id,65775af3b3801200084a3aa4,,Feel Good Drama,yes
-808,Entertainment,Generation Drama,Tubi,id,400000070,,Generation Drama,yes
-809,Entertainment,Jane the Virgin,Pluto TV,id,6a4bf0a89ad0c6d75edc026b,,Jane the Virgin,yes
-810,Entertainment,More TV Drama,Pluto TV,id,613260e4bdb71c00070d63fa,,More TV Drama,yes
-811,Entertainment,Narcos,Pluto TV,id,5f7274806621ff00072651ff,,Narcos,yes
-812,Entertainment,Nikita,Tubi,id,400000071,,Nikita,yes
-813,Entertainment,Pluto TV Hometown Drama,Pluto TV,id,69d6c7befde57cd5ba0160c3,,Pluto TV Hometown Drama,yes
-814,Entertainment,Pluto TV Royal Drama,Pluto TV,id,6a4fd96d7652851fb490204f,,Pluto TV Royal Drama,yes
-815,Entertainment,Primetime Soaps,Plex,id,6a1610bebdf296985fd95603-66b13a1f4893b3d48c72db19,,Primetime Soaps,yes
+805,Entertainment · Drama & Series,Criminal Minds,Pluto TV,id,65653817c917a5000844bc30,,Criminal Minds,yes
+806,Entertainment · Drama & Series,Ebony TV Drama,Pluto TV,id,6675c713fc3a46000863dde7,,Ebony TV Drama,yes
+807,Entertainment · Drama & Series,Feel Good Drama,Pluto TV,id,65775af3b3801200084a3aa4,,Feel Good Drama,yes
+808,Entertainment · Drama & Series,Generation Drama,Tubi,id,400000070,,Generation Drama,yes
+809,Entertainment · Drama & Series,Jane the Virgin,Pluto TV,id,6a4bf0a89ad0c6d75edc026b,,Jane the Virgin,yes
+810,Entertainment · Drama & Series,More TV Drama,Pluto TV,id,613260e4bdb71c00070d63fa,,More TV Drama,yes
+811,Entertainment · Drama & Series,Narcos,Pluto TV,id,5f7274806621ff00072651ff,,Narcos,yes
+812,Entertainment · Drama & Series,Nikita,Tubi,id,400000071,,Nikita,yes
+813,Entertainment · Drama & Series,Pluto TV Hometown Drama,Pluto TV,id,69d6c7befde57cd5ba0160c3,,Pluto TV Hometown Drama,yes
+814,Entertainment · Drama & Series,Pluto TV Royal Drama,Pluto TV,id,6a4fd96d7652851fb490204f,,Pluto TV Royal Drama,yes
+815,Entertainment · Drama & Series,Primetime Soaps,Plex,id,6a1610bebdf296985fd95603-66b13a1f4893b3d48c72db19,,Primetime Soaps,yes
 816,Drama,ROMCOM K-Drama,Plex,id,6a1610bebdf296985fd95603-68b9f495fcc3cf129dc29960,,ROMCOM K-Drama,no
 817,Sci-Fi & Fantasy,Supernatural Drama,Pluto TV,id,5f24662bebe0f0000767de32,,Supernatural Drama,yes
-818,Entertainment,Bold & the Beautiful,Xumo,id,99951476,,The Bold and the Beautiful,yes
-819,Entertainment,Third Watch,Tubi,id,400000300,,Third Watch,yes
+818,Entertainment · Drama & Series,Bold & the Beautiful,Xumo,id,99951476,,The Bold and the Beautiful,yes
+819,Entertainment · Drama & Series,Third Watch,Tubi,id,400000300,,Third Watch,yes
 900,Crime & Mystery,20/20,Xumo,id,99951518,,20/20,yes
 901,Crime & Mystery,48 Hours,Local Now,id,LN_FAB3945A-F8EB-4ED4-B8A5-05FCEA44FD4A,,48 Hours,yes
 902,Crime & Mystery,60 Days In,Samsung TV Plus,id,USBD42000073E,,60 Days In by A&E,yes
@@ -710,107 +710,107 @@ number,group,name,service,match,key,mychannels,original_name,include
 1288,Reality,Warner Bros. TV Say Yes to the Dress,Pluto TV,id,6532e8342cf13100083b404c,,Warner Bros. TV Say Yes to the Dress,no
 1289,Lifestyle & Reality,Wicked Tuna,Pluto TV,id,686c2677ed17cf4c900a496d,,Wicked Tuna,yes
 1290,Reality,Reality TV,Xumo,id,99991364,,Xumo Free Reality TV,no
-1400,Entertainment,25 Words or Less,Xumo,id,99991659,,25 Words or Less,yes
-1401,Entertainment,American Gladiators,Plex,id,6a1610bebdf296985fd95603-6876f9be20555588ef322221,,American Gladiators by MGM,yes
-1402,Entertainment,BBC Game Shows,Plex,id,6a1610bebdf296985fd95603-656229e4b7d737841f30a4fb,,BBC Game Shows,yes
+1400,Entertainment · Game Shows,25 Words or Less,Xumo,id,99991659,,25 Words or Less,yes
+1401,Entertainment · Game Shows,American Gladiators,Plex,id,6a1610bebdf296985fd95603-6876f9be20555588ef322221,,American Gladiators by MGM,yes
+1402,Entertainment · Game Shows,BBC Game Shows,Plex,id,6a1610bebdf296985fd95603-656229e4b7d737841f30a4fb,,BBC Game Shows,yes
 1403,Lifestyle & Reality,Beyond the Gates,Pluto TV,id,687ff00ff6bc08130f16ab81,,Beyond the Gates,yes
 1404,Comedy & Classic TV,BUZZR,Roku Channel,id,562baf35c5da56cc91cdea41537b43f9,,BUZZR,yes
-1405,Entertainment,Deal Or No Deal,Xumo,id,99991113,,Deal Or No Deal,yes
+1405,Entertainment · Game Shows,Deal Or No Deal,Xumo,id,99991113,,Deal Or No Deal,yes
 1406,Game Shows,Deal or No Deal USA,Tubi,id,670604,,Deal or No Deal USA,no
 1407,Game Shows,Dr. Phil,Xumo,id,99951370,,Dr. Phil,no
-1408,Entertainment,Game Show Central,Tubi,id,673411,,Game Show Central,yes
+1408,Entertainment · Game Shows,Game Show Central,Tubi,id,673411,,Game Show Central,yes
 1409,Lifestyle & Reality,GrowthDay Network,Pluto TV,id,69699ae5d301d54fb3dc1499,,GrowthDay Network,yes
 1410,Lifestyle & Reality,Judge Faith,Plex,id,6a1610bebdf296985fd95603-5f5132da62fe160040f26b5b,,Judge Faith,yes
 1411,Lifestyle & Reality,Judge Nosey,Pluto TV,id,5e9decb953e157000752321c,,Judge Nosey,yes
-1412,Entertainment,Let's Make a Deal,Roku Channel,id,ffe5d9e0480d1c5e1dcead3abd966ac7,,Let's Make a Deal,yes
-1413,Entertainment,Let's Make A Deal Classic,Samsung TV Plus,id,US7000229B,,Let's Make A Deal Classic,yes
-1414,Entertainment,Pluto TV Game Shows,Pluto TV,id,6036e7c385749f00075dbd3b,,Pluto TV Game Shows,yes
-1415,Entertainment,Scrambled Up,Samsung TV Plus,id,US1400019FA,,Scrambled Up,yes
-1416,Entertainment,Supermarket Sweep,Roku Channel,id,62b4eba68f3051c68d2beb22dc94ebbc,,Supermarket Sweep,yes
+1412,Entertainment · Game Shows,Let's Make a Deal,Roku Channel,id,ffe5d9e0480d1c5e1dcead3abd966ac7,,Let's Make a Deal,yes
+1413,Entertainment · Game Shows,Let's Make A Deal Classic,Samsung TV Plus,id,US7000229B,,Let's Make A Deal Classic,yes
+1414,Entertainment · Game Shows,Pluto TV Game Shows,Pluto TV,id,6036e7c385749f00075dbd3b,,Pluto TV Game Shows,yes
+1415,Entertainment · Game Shows,Scrambled Up,Samsung TV Plus,id,US1400019FA,,Scrambled Up,yes
+1416,Entertainment · Game Shows,Supermarket Sweep,Roku Channel,id,62b4eba68f3051c68d2beb22dc94ebbc,,Supermarket Sweep,yes
 1417,Lifestyle & Reality,The Biggest Loser,Tubi,id,677790,,The Biggest Loser,yes
-1418,Entertainment,Celebrity Name Game,Xumo,id,99951224,,The Celebrity Name Game Channel,yes
+1418,Entertainment · Game Shows,Celebrity Name Game,Xumo,id,99951224,,The Celebrity Name Game Channel,yes
 1419,Lifestyle & Reality,The Doctors,Roku Channel,id,1a2266aeb6892914c687ebb3b58c2324,,The Doctors,yes
 1420,Lifestyle & Reality,Judge Judy Channel,Pluto TV,id,6283d51144ad8f0007fa382d,,The Judge Judy Channel,yes
-1421,Entertainment,Price Is Right,Pluto TV,id,643f035d5a0cd50008361534,,The Price Is Right,yes
-1422,Entertainment,Price Is Right: The Barker Era,Roku Channel,id,4ad47ace83b25065955adca3f8e9bdcf,,The Price Is Right: The Barker Era,yes
+1421,Entertainment · Game Shows,Price Is Right,Pluto TV,id,643f035d5a0cd50008361534,,The Price Is Right,yes
+1422,Entertainment · Game Shows,Price Is Right: The Barker Era,Roku Channel,id,4ad47ace83b25065955adca3f8e9bdcf,,The Price Is Right: The Barker Era,yes
 1423,Lifestyle & Reality,Tony Robbins,Pluto TV,id,68757effdf333e336be1e49f,,Tony Robbins Network,yes
 1424,Lifestyle & Reality,Wendy Williams,Xumo,id,99951433,,Wendy Williams,yes
 1425,Game Shows,Wipeout Extra,Local Now,id,LN_42903FD3-42A2-4352-A2F2-293575CA4C4F,,Wipeout Extra,no
-1426,Entertainment,Wipeout Xtra,Tubi,id,670603,,Wipeout Xtra,yes
+1426,Entertainment · Competition & Variety,Wipeout Xtra,Tubi,id,670603,,Wipeout Xtra,yes
 1427,Lifestyle & Reality,World Of Love Island,Roku Channel,id,dacd8aab4ff68232ed9d452aa706e2e6,,World Of Love Island,yes
-1428,Entertainment,Game Show TV,Xumo,id,99991639,,Xumo Free Game Show TV,yes
+1428,Entertainment · Game Shows,Game Show TV,Xumo,id,99991639,,Xumo Free Game Show TV,yes
 1429,Lifestyle & Reality,Cutlers Court,Samsung TV Plus,id,US700020AX,,Cutlers Court,yes
 1430,Lifestyle & Reality,Divorce Court,Xumo,id,99991346,,Divorce Court,yes
 1431,Lifestyle & Reality,Paternity Court,Roku Channel,id,ce8a61a75e94b71f52ad51ed92b1ec65,,Paternity Court,yes
-1500,Entertainment,ABC Entertains Australia,LG Channels,id,abcentertains_entert_US,,ABC Entertains Australia,yes
-1501,Entertainment,Acorn TV Mysteries,Roku Channel,id,fb8579bf16248ce630f42f129ed2e8d5,,Acorn TV Mysteries,yes
-1502,Entertainment,America's Got Talent,Roku Channel,id,3580b15015379c4256440b0e119d46ed,,America's Got Talent,yes
-1503,Entertainment,American Ninja Warrior,Roku Channel,id,eec9d131b4095083a23c485d804c8b2d,,American Ninja Warrior,yes
+1500,Entertainment · Competition & Variety,ABC Entertains Australia,LG Channels,id,abcentertains_entert_US,,ABC Entertains Australia,yes
+1501,Entertainment · Drama & Series,Acorn TV Mysteries,Roku Channel,id,fb8579bf16248ce630f42f129ed2e8d5,,Acorn TV Mysteries,yes
+1502,Entertainment · Competition & Variety,America's Got Talent,Roku Channel,id,3580b15015379c4256440b0e119d46ed,,America's Got Talent,yes
+1503,Entertainment · Competition & Variety,American Ninja Warrior,Roku Channel,id,eec9d131b4095083a23c485d804c8b2d,,American Ninja Warrior,yes
 1504,Documentary & Science,Ancient Aliens,Roku Channel,id,fe08b9ce5c80c8a52c5253d026d9395c,,Ancient Aliens,yes
 1505,Entertainment,Azteca Internacional,Roku Channel,id,5e709cfe55d955ec899903cde681a5a4,,Azteca Internacional,no
 1506,Lifestyle & Reality,BBC Top Gear,LG Channels,id,bbctopgear8minother_bbctgsf_US,,BBC Top Gear,yes
-1507,Entertainment,Best of Dr. Phil,Roku Channel,id,6d4ae9d9d0df5122a0811cff961b24b2,,Best of Dr. Phil,yes
-1508,Entertainment,BET Pluto TV,Pluto TV,id,5ca670f6593a5d78f0e85aed,,BET Pluto TV,yes
+1507,Entertainment · Talk & Celebrity,Best of Dr. Phil,Roku Channel,id,6d4ae9d9d0df5122a0811cff961b24b2,,Best of Dr. Phil,yes
+1508,Entertainment · Competition & Variety,BET Pluto TV,Pluto TV,id,5ca670f6593a5d78f0e85aed,,BET Pluto TV,yes
 1509,Lifestyle & Reality,Black Enterprise Streaming TV,Local Now,id,LN_34BB5F8F-9AD6-45F7-A897-0A4574D5F8EC,,Black Enterprise Streaming Television,yes
-1510,Entertainment,Candyjar,Roku Channel,id,e9d183acab06314b2bcddbb7ed391e70,,Candyjar,yes
+1510,Entertainment · Drama & Series,Candyjar,Roku Channel,id,e9d183acab06314b2bcddbb7ed391e70,,Candyjar,yes
 1511,Entertainment,Caso Cerrado,Roku Channel,id,0de9839c79b758589c580dcdd4b40a8a,,Caso Cerrado,no
 1512,Lifestyle & Reality,Chaos on Cam,Roku Channel,id,99e44ea6699928b32c444dce774b9b32,,Chaos on Cam by A&E,yes
 1513,Lifestyle & Reality,Cheaters,Roku Channel,id,363301aa078e555ebd034290488bc9cf,,Cheaters,yes
-1514,Entertainment,Complex TV,Roku Channel,id,2a243861dea754eabb13a92e1106a4af,,Complex TV,yes
-1515,Entertainment,Confess by Nosey,Roku Channel,id,390053bfbc6858999cb0d6354b57d938,,Confess by Nosey,yes
+1514,Entertainment · Competition & Variety,Complex TV,Roku Channel,id,2a243861dea754eabb13a92e1106a4af,,Complex TV,yes
+1515,Entertainment · Talk & Celebrity,Confess by Nosey,Roku Channel,id,390053bfbc6858999cb0d6354b57d938,,Confess by Nosey,yes
 1516,Entertainment,Cuando Los Angeles Caen,Roku Channel,id,a61227fe8ede21ffc0e223763ccbe42f,,Cuando Los Angeles Caen,no
-1517,Entertainment,Def Jam,Tubi,id,400000117,,Def Jam,yes
+1517,Entertainment · Competition & Variety,Def Jam,Tubi,id,400000117,,Def Jam,yes
 1518,Entertainment,El Señor de los Cielos,Roku Channel,id,5ae9fb0c6e015b0d951063f6a6b39ee5,,El Señor de los Cielos,no
 1519,Entertainment,EMOCIÓN ATRES TV,Roku Channel,id,770c7e1794505869b1ce94c84905ecea,,EMOCIÓN ATRES TV,no
-1520,Entertainment,Envoy FAST,Local Now,id,LN_7D05BF5B-6707-409E-AD5F-347362F0EF9F,,Envoy FAST,yes
-1521,Entertainment,ET,Xumo,id,99991670,,ET,yes
-1522,Entertainment,FGTeeV,Roku Channel,id,e63d49e8acd7557596d091b3fa262999,,FGTeeV,yes
-1523,Entertainment,FOX SOUL,Tubi,id,555382,,FOX SOUL,yes
+1520,Entertainment · Talk & Celebrity,Envoy FAST,Local Now,id,LN_7D05BF5B-6707-409E-AD5F-347362F0EF9F,,Envoy FAST,yes
+1521,Entertainment · Talk & Celebrity,ET,Xumo,id,99991670,,ET,yes
+1522,Entertainment · Competition & Variety,FGTeeV,Roku Channel,id,e63d49e8acd7557596d091b3fa262999,,FGTeeV,yes
+1523,Entertainment · Talk & Celebrity,FOX SOUL,Tubi,id,555382,,FOX SOUL,yes
 1524,Entertainment,FreeTV Estelar,Roku Channel,id,beb2be3222295798a8828458bea458ba,,FreeTV Estelar,no
 1525,Entertainment,FreeTV Sureño,Roku Channel,id,59d2dbddc997559bb7b689a7c887cba4,,FreeTV Sureño,no
 1526,Lifestyle & Reality,Ghost Hunters,Roku Channel,id,e3a9171a7b9155ca89ba9f7f3e1a6bde,,Ghost Hunters,yes
-1527,Entertainment,Grit Xtra,Roku Channel,id,923cd8e7aa1e5a5898aad41fdf6a0f0f,,Grit Xtra,yes
-1528,Entertainment,Highway To Heaven,Roku Channel,id,dcecb48012b5c99824cb0b1667f4499c,,Highway To Heaven,yes
-1529,Entertainment,Hot Ones,Roku Channel,id,fb29ccf15bc8583ca1db8c42902eeae8,,Hot Ones,yes
-1530,Entertainment,Inside Edition,Local Now,id,LN_F18D7F32-BC3A-444E-BB73-8F5336F53EFC,,Inside Edition,yes
-1531,Entertainment,iShowSpeed TV,Roku Channel,id,0597d2a4b388b1497a9bf48812e5d070,,iShowSpeed TV,yes
-1532,Entertainment,Johnny Carson TV,Roku Channel,id,92b50144a69f5862a6d398c478fa6aa0,,Johnny Carson TV,yes
+1527,Entertainment · Drama & Series,Grit Xtra,Roku Channel,id,923cd8e7aa1e5a5898aad41fdf6a0f0f,,Grit Xtra,yes
+1528,Entertainment · Drama & Series,Highway To Heaven,Roku Channel,id,dcecb48012b5c99824cb0b1667f4499c,,Highway To Heaven,yes
+1529,Entertainment · Talk & Celebrity,Hot Ones,Roku Channel,id,fb29ccf15bc8583ca1db8c42902eeae8,,Hot Ones,yes
+1530,Entertainment · Talk & Celebrity,Inside Edition,Local Now,id,LN_F18D7F32-BC3A-444E-BB73-8F5336F53EFC,,Inside Edition,yes
+1531,Entertainment · Competition & Variety,iShowSpeed TV,Roku Channel,id,0597d2a4b388b1497a9bf48812e5d070,,iShowSpeed TV,yes
+1532,Entertainment · Talk & Celebrity,Johnny Carson TV,Roku Channel,id,92b50144a69f5862a6d398c478fa6aa0,,Johnny Carson TV,yes
 1533,Entertainment,Jorge Ramos: Asi Veo Las Cosas,Roku Channel,id,69e286e45a360c02a5966c668726172f,,Jorge Ramos: Asi Veo Las Cosas,no
-1534,Entertainment,JoySauce Network,Roku Channel,id,c286329d1f29a733310084d34ad01f3c,,JoySauce Network,yes
-1535,Entertainment,Jubilee,Tubi,id,400000287,,Jubilee,yes
-1536,Entertainment,Kalogeras Sisters,Roku Channel,id,6212fc29da09d7938c80b54a09f3fd69,,Kalogeras Sisters TV,yes
+1534,Entertainment · Competition & Variety,JoySauce Network,Roku Channel,id,c286329d1f29a733310084d34ad01f3c,,JoySauce Network,yes
+1535,Entertainment · Competition & Variety,Jubilee,Tubi,id,400000287,,Jubilee,yes
+1536,Entertainment · Competition & Variety,Kalogeras Sisters,Roku Channel,id,6212fc29da09d7938c80b54a09f3fd69,,Kalogeras Sisters TV,yes
 1537,Comedy & Classic TV,Life with Derek,Roku Channel,id,223627443ebe5007b1b9461cc1ea297e,,Life with Derek,yes
-1538,Entertainment,Logo Pluto TV,Pluto TV,id,5ce5a8954311f992edbe1da2,,Logo Pluto TV,yes
-1539,Entertainment,Made In Hollywood,Plex,id,6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0,,Made In Hollywood,yes
-1540,Entertainment,Midsomer Murders,Roku Channel,id,d1e4e369eda359c897e1fdfd8286b19b,,Midsomer Murders,yes
-1541,Entertainment,MrBeast,Roku Channel,id,bcd2f34b280f5bae874ed3b487a96e96,,MrBeast,yes
-1542,Entertainment,Murdoch Mysteries,Roku Channel,id,93f5a4f02ad22cf28104ffc6726e9e82,,Murdoch Mysteries,yes
-1543,Entertainment,Mythical 24/7,Tubi,id,400000290,,Mythical 24/7,yes
+1538,Entertainment · Competition & Variety,Logo Pluto TV,Pluto TV,id,5ce5a8954311f992edbe1da2,,Logo Pluto TV,yes
+1539,Entertainment · Talk & Celebrity,Made In Hollywood,Plex,id,6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0,,Made In Hollywood,yes
+1540,Entertainment · Drama & Series,Midsomer Murders,Roku Channel,id,d1e4e369eda359c897e1fdfd8286b19b,,Midsomer Murders,yes
+1541,Entertainment · Competition & Variety,MrBeast,Roku Channel,id,bcd2f34b280f5bae874ed3b487a96e96,,MrBeast,yes
+1542,Entertainment · Drama & Series,Murdoch Mysteries,Roku Channel,id,93f5a4f02ad22cf28104ffc6726e9e82,,Murdoch Mysteries,yes
+1543,Entertainment · Competition & Variety,Mythical 24/7,Tubi,id,400000290,,Mythical 24/7,yes
 1544,Lifestyle & Reality,Nosey,Roku Channel,id,d216c2141a835cfcbe34a7d1b7d2e078,,Nosey,yes
 1545,Entertainment,Novelísima,Roku Channel,id,b55fbe1ff60e55a688fdaa35dd790083,,Novelísima,no
 1546,Lifestyle & Reality,On Patrol: Live,LG Channels,id,FREQ1287-US,,On Patrol: Live,yes
-1547,Entertainment,Paramount+ Picks,Pluto TV,id,5ff8c708653d080007361b14,,Paramount+ Picks,no
-1548,Entertainment,Penn & Teller: Fool Us,Roku Channel,id,395e5ab16c63e8c58af0680395af35a6,,Penn & Teller: Fool Us,yes
-1549,Entertainment,Pluto TV Pride,Pluto TV,id,69fa3faab9c0f0d444e64de3,,Pluto TV Pride,yes
-1550,Entertainment,Portrait TV,LG Channels,id,portraittv_amg30859c1_us,,Portrait TV,yes
-1551,Entertainment,Reelz Famous & Infamous,Roku Channel,id,8abbea29b86a5a5da299c7ef2e288cab,,Reelz Famous and Infamous,yes
-1552,Entertainment,Revolt Mixtape,Roku Channel,id,07143b8eb2940144933e5faadb8c19e2,,Revolt Mixtape,yes
-1553,Entertainment,Revry,Xumo,id,99991296,,Revry,yes
-1554,Entertainment,Robot Wars by Mech+,Plex,id,6a1610bebdf296985fd95603-6470477fe536e0faaf10be9d,,Robot Wars by Mech+,yes
+1547,Entertainment · Competition & Variety,Paramount+ Picks,Pluto TV,id,5ff8c708653d080007361b14,,Paramount+ Picks,no
+1548,Entertainment · Competition & Variety,Penn & Teller: Fool Us,Roku Channel,id,395e5ab16c63e8c58af0680395af35a6,,Penn & Teller: Fool Us,yes
+1549,Entertainment · Competition & Variety,Pluto TV Pride,Pluto TV,id,69fa3faab9c0f0d444e64de3,,Pluto TV Pride,yes
+1550,Entertainment · Competition & Variety,Portrait TV,LG Channels,id,portraittv_amg30859c1_us,,Portrait TV,yes
+1551,Entertainment · Talk & Celebrity,Reelz Famous & Infamous,Roku Channel,id,8abbea29b86a5a5da299c7ef2e288cab,,Reelz Famous and Infamous,yes
+1552,Entertainment · Competition & Variety,Revolt Mixtape,Roku Channel,id,07143b8eb2940144933e5faadb8c19e2,,Revolt Mixtape,yes
+1553,Entertainment · Competition & Variety,Revry,Xumo,id,99991296,,Revry,yes
+1554,Entertainment · Competition & Variety,Robot Wars by Mech+,Plex,id,6a1610bebdf296985fd95603-6470477fe536e0faaf10be9d,,Robot Wars by Mech+,yes
 1555,Comedy & Classic TV,Dick Van Dyke Show,Roku Channel,id,b84d4953c086589c9d5202b7895552a7,,The Dick Van Dyke Show,yes
-1556,Entertainment,Ed Sullivan Show,Roku Channel,id,707e6e216be8369fb30f6960f8cf667e,,The Ed Sullivan Show,yes
-1557,Entertainment,Graham Norton Show,Roku Channel,id,5934441271a0583124d84d704f600bcc,,The Graham Norton Show,yes
-1558,Entertainment,The Masked Singer,Roku Channel,id,34b686f999ecaacfbcd91bb5195c3124,,The Masked Singer,yes
-1559,Entertainment,TMZ,Tubi,id,641496,,TMZ,yes
+1556,Entertainment · Competition & Variety,Ed Sullivan Show,Roku Channel,id,707e6e216be8369fb30f6960f8cf667e,,The Ed Sullivan Show,yes
+1557,Entertainment · Talk & Celebrity,Graham Norton Show,Roku Channel,id,5934441271a0583124d84d704f600bcc,,The Graham Norton Show,yes
+1558,Entertainment · Competition & Variety,The Masked Singer,Roku Channel,id,34b686f999ecaacfbcd91bb5195c3124,,The Masked Singer,yes
+1559,Entertainment · Talk & Celebrity,TMZ,Tubi,id,641496,,TMZ,yes
 1560,Entertainment,Top Barça,Roku Channel,id,b3eb95a883bfcd7b458d9ec965cedb35,,Top Barça,no
 1561,Movies,Tribeca,LG Channels,id,tribeca_tribe_US,,Tribeca,yes
-1562,Entertainment,TV One Stars & Stories,Xumo,id,99951379,,TV One Stars & Stories,yes
+1562,Entertainment · Talk & Celebrity,TV One Stars & Stories,Xumo,id,99951379,,TV One Stars & Stories,yes
 1563,Entertainment,TVOAI Channel,Roku Channel,id,a77b94bceefad7df653d27acc05ae420,,TVOAI Channel,no
-1564,Entertainment,Unspeakable,Roku Channel,id,11a0e337ea9b53d4b7a9517e219d7f5b,,Unspeakable,yes
+1564,Entertainment · Competition & Variety,Unspeakable,Roku Channel,id,11a0e337ea9b53d4b7a9517e219d7f5b,,Unspeakable,yes
 1565,Entertainment,Vas O No Vas USA,Roku Channel,id,cdfd1ee39343a406984976d2687e894d,,Vas O No Vas USA,no
 1566,Entertainment,Venevisión Internacional,Roku Channel,id,cc04d77fd589a818cd036c850b6be867,,Venevisión Internacional,no
 1567,Entertainment,Vice,Tubi,id,400000195,,Vice,no
-1568,Entertainment,Vice Entertainment,Xumo,id,99951453,,Vice Entertainment,yes
+1568,Entertainment · Competition & Variety,Vice Entertainment,Xumo,id,99951453,,Vice Entertainment,yes
 1569,Sports,Watch AEW,Roku Channel,id,8346c21c4b5b032cca68a74933e7642b,,Watch AEW,yes
 1570,Entertainment,ÚNICA TV,Roku Channel,id,427be38e736e5c6e92bd1cec086e941a,,ÚNICA TV,no
 1600,Kids & Family,123GO!,Plex,id,6a1610bebdf296985fd95603-63eecb32ac23d1ee072087cb,,123GO!,yes
@@ -1364,7 +1364,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5027,Lifestyle & Reality,Awe,TCL tv+,name,Awe -TCL,,Awe,yes
 5028,Lifestyle & Reality,Awe Plus,TCL tv+,name,Awe Plus -TCL,,Awe Plus,yes
 5029,Sports,AYM Sports,FreeLiveSports,name,AYM Sports,,AYM Sports,no
-5030,Entertainment,Backstage,TCL tv+,name,Backstage -TCL (Geo),,Backstage (Geo),yes
+5030,Entertainment · Competition & Variety,Backstage,TCL tv+,name,Backstage -TCL (Geo),,Backstage (Geo),yes
 5031,More Channels,Balle Balle,TCL tv+,name,Balle Balle -TCL,,Balle Balle,no
 5032,More Channels,beIN Sports Xtra en Espanol,FreeLiveSports,name,beIN Sports Xtra en Espanol,,beIN Sports Xtra en Espanol,no
 5033,More Channels,Bein Xtra Espanol,TCL tv+,name,Bein Xtra Espanol -TCL,,Bein Xtra Espanol,no
@@ -1375,7 +1375,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5038,Sports,Big 12 Network,FreeLiveSports,name,Big 12 Network,,Big 12 Network,yes
 5039,Movies,Bigtjme .US,TCL tv+,name,Bigtjme .US -TCL,,Bigtjme .US,yes
 5040,More Channels,Bodas+,Local Now,name,Bodas+,,Bodas+,no
-5041,Entertainment,Bonanza-Billies TV,Vizio WatchFree+,name,Bonanza-Billies TV,,Bonanza-Billies TV,yes
+5041,Entertainment · Drama & Series,Bonanza-Billies TV,Vizio WatchFree+,name,Bonanza-Billies TV,,Bonanza-Billies TV,yes
 5042,News,Boston 25,Xumo,name,Boston 25,,Boston 25,yes
 5043,More Channels,Brat TV other alt,TCL tv+,name,Brat TV other alt -TCL,,Brat TV other alt,no
 5044,News,Breaking News,Vizio WatchFree+,name,Breaking News,,Breaking News,yes
@@ -1394,7 +1394,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5057,More Channels,Cinenanar,TCL tv+,name,Cinenanar -TCL,,Cinenanar,no
 5058,Movies,Cinepride,DistroTV,name,Cinepride,,Cinepride,yes
 5059,News,CNN Xpress,Local Now,name,CNN Xpress,,CNN Xpress,yes
-5060,Entertainment,Craction TV,TCL tv+,name,Craction TV -TCL,,Craction TV,yes
+5060,Entertainment · Competition & Variety,Craction TV,TCL tv+,name,Craction TV -TCL,,Craction TV,yes
 5061,More Channels,Craftsy TV,TCL tv+,name,Craftsy TV -TCL,,Craftsy TV,no
 5062,More Channels,Daystar Español,DistroTV,name,Daystar Español,,Daystar Español,no
 5063,More Channels,Daystar TV,DistroTV,name,Daystar TV,,Daystar TV,no
@@ -1406,16 +1406,16 @@ number,group,name,service,match,key,mychannels,original_name,include
 5069,More Channels,Discovering China,DistroTV,name,Discovering China,,Discovering China,no
 5070,Documentary & Science,Docsville,TCL tv+,name,Docsville -TCL,,Docsville,yes
 5071,Lifestyle & Reality,Dont tell the Bride,TCL tv+,name,Dont tell the Bride -TCL,,Dont tell the Bride,yes
-5072,Entertainment,Dungeon TV,DistroTV,name,Dungeon TV,,Dungeon TV,yes
+5072,Entertainment · Competition & Variety,Dungeon TV,DistroTV,name,Dungeon TV,,Dungeon TV,yes
 5073,Sports,eClutch Access,FreeLiveSports,name,eClutch Access,,eClutch Access,yes
-5074,Entertainment,Emotional,TCL tv+,name,Emotional -TCL,,Emotional,no
+5074,Entertainment · Competition & Variety,Emotional,TCL tv+,name,Emotional -TCL,,Emotional,no
 5075,Lifestyle & Reality,Escape TV,FreeLiveSports,name,Escape TV,,Escape TV,yes
 5076,Sports,Eurovision Sport,FreeLiveSports,name,Eurovision Sport,,Eurovision Sport,no
 5077,More Channels,Expedientes Sobrenaturales,Local Now,name,Expedientes Sobrenaturales,,Expedientes Sobrenaturales,no
 5078,Sci-Fi & Fantasy,FilmRise Sci-Fi,Vizio WatchFree+,name,FilmRise Sci-Fi,,FilmRise Sci-Fi,yes
 5079,Sci-Fi & Fantasy,Filmrise Z Nation,Vizio WatchFree+,name,Filmrise Z Nation,,Filmrise Z Nation,yes
 5080,Movies,Filmzie,TCL tv+,name,Filmzie -TCL,,Filmzie,yes
-5081,Entertainment,Finepoint,TCL tv+,name,Finepoint -TCL,,Finepoint,yes
+5081,Entertainment · Drama & Series,Finepoint,TCL tv+,name,Finepoint -TCL,,Finepoint,yes
 5082,Sports,Fite 24/7,FreeLiveSports,name,Fite 24/7,,Fite 24/7,yes
 5083,Sports,Foosball TV,FreeLiveSports,name,Foosball TV,,Foosball TV,yes
 5084,Lifestyle & Reality,Fork & Flight,Vizio WatchFree+,name,Fork & Flight,,Fork & Flight,yes
@@ -1455,7 +1455,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5118,More Channels,Frequence Novelas,TCL tv+,name,Frequence Novelas -TCL (Geo),,Frequence Novelas (Geo),no
 5119,Movies,Frightflix,DistroTV,name,Frightflix,,Frightflix,yes
 5120,Entertainment,Futcrunch,Vizio WatchFree+,name,Futcrunch,,Futcrunch,no
-5121,Entertainment,Galxy TV,DistroTV,name,Galxy TV,,Galxy TV,yes
+5121,Entertainment · Drama & Series,Galxy TV,DistroTV,name,Galxy TV,,Galxy TV,yes
 5122,More Channels,GCTV,FreeLiveSports,name,GCTV,,GCTV,no
 5123,Sports,Goal TV,FreeLiveSports,name,Goal TV,,Goal TV,yes
 5124,Sports,Golf Network,FreeLiveSports,name,Golf Network,,Golf Network,yes
@@ -1493,7 +1493,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5156,News,KSBY News,Vizio WatchFree+,name,KSBY News,,KSBY News,yes
 5157,News,KSHB 41,Vizio WatchFree+,name,KSHB 41,,KSHB 41,yes
 5158,News,KTVH,Vizio WatchFree+,name,KTVH,,KTVH,yes
-5159,Entertainment,Law by Mike,Vizio WatchFree+,name,Law by Mike,,Law by Mike,yes
+5159,Entertainment · Competition & Variety,Law by Mike,Vizio WatchFree+,name,Law by Mike,,Law by Mike,yes
 5160,More Channels,Le meilleur D'arthur,TCL tv+,name,Le meilleur D'arthur -TCL (Geo),,Le meilleur D'arthur (Geo),no
 5161,More Channels,Les Amours,TCL tv+,name,Les Amours -TCL (Geo),,Les Amours (Geo),no
 5162,More Channels,Les secrets denos regions,TCL tv+,name,Les secrets denos regions -TCL (Geo),,Les secrets denos regions (Geo),no
@@ -1503,7 +1503,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5166,News,Local Now NYC,Local Now,name,Local Now NYC,,Local Now NYC,yes
 5167,Crime & Mystery,Love Kills,Vizio WatchFree+,name,Love Kills,,Love Kills,yes
 5168,More Channels,Love Nature en Español,Vizio WatchFree+,name,Love Nature en Español,,Love Nature en Español,no
-5169,Entertainment,Love Quest,TCL tv+,name,Love Quest -TCL,,Love Quest,yes
+5169,Entertainment · Competition & Variety,Love Quest,TCL tv+,name,Love Quest -TCL,,Love Quest,yes
 5170,More Channels,Love the Planet C10 not identified,TCL tv+,name,Love the Planet C10 not identified -TCL (Geo),,Love the Planet C10 not identified (Geo),no
 5171,More Channels,Love the Planet C11 not identified,TCL tv+,name,Love the Planet C11 not identified -TCL (Geo),,Love the Planet C11 not identified (Geo),no
 5172,More Channels,Love the Planet Spanish,TCL tv+,name,Love the Planet Spanish -TCL (Geo),,Love the Planet Spanish (Geo),no
@@ -1551,7 +1551,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5214,Music,Now 90s,TCL tv+,name,Now 90s -TCL,,Now 90s,yes
 5215,Lifestyle & Reality,Omstars TV,FreeLiveSports,name,Omstars TV,,Omstars TV,yes
 5216,News,One America News,TCL tv+,name,One America News -TCL (Geo),,One America News (Geo),yes
-5217,Entertainment,Out TV Proud,TCL tv+,name,Out TV Proud -TCL (Geo),,Out TV Proud (Geo),yes
+5217,Entertainment · Competition & Variety,Out TV Proud,TCL tv+,name,Out TV Proud -TCL (Geo),,Out TV Proud (Geo),yes
 5218,Lifestyle & Reality,Outdoor Action TV,TCL tv+,name,Outdoor Action TV -TCL,,Outdoor Action TV,yes
 5219,Documentary & Science,PBS History,TCL tv+,name,PBS History -TCL,,PBS History,yes
 5220,Sports,PBTV,TCL tv+,name,PBTV -TCL (Geo),,PBTV (Geo),yes
@@ -1570,7 +1570,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5233,More Channels,Sabor Arte 2,TCL tv+,name,Sabor Arte 2 -TCL (Geo),,Sabor Arte 2 (Geo),no
 5234,News,Schwab Network,Vizio WatchFree+,name,Schwab Network,,Schwab Network,yes
 5235,Documentary & Science,Science Is Amazing,Vizio WatchFree+,name,Science Is Amazing,,Science Is Amazing,yes
-5236,Entertainment,Screamin,TCL tv+,name,Screamin -TCL,,Screamin,yes
+5236,Entertainment · Drama & Series,Screamin,TCL tv+,name,Screamin -TCL,,Screamin,yes
 5237,Lifestyle & Reality,Screendreams by Invincible,DistroTV,name,Screendreams by Invincible,,Screendreams by Invincible,yes
 5238,Entertainment,Sensical Gaming,Vizio WatchFree+,name,Sensical Gaming,,Sensical Gaming,no
 5239,More Channels,Shark Tank Latino,Vizio WatchFree+,name,Shark Tank Latino,,Shark Tank Latino,no
@@ -1605,10 +1605,10 @@ number,group,name,service,match,key,mychannels,original_name,include
 5268,More Channels,Design Network alt,TCL tv+,name,The Design Network alt -TCL,,The Design Network alt,no
 5269,Lifestyle & Reality,Homestyle Channel .US,TCL tv+,name,The Homestyle Channel .US -TCL,,The Homestyle Channel .US,yes
 5270,More Channels,Original Harlem Globetrotters,Vizio WatchFree+,name,The Original Harlem Globetrotters,,The Original Harlem Globetrotters,no
-5271,Entertainment,Price is Right: Drew Carey,Vizio WatchFree+,name,The Price is Right: Drew Carey,,The Price is Right: Drew Carey,yes
-5272,Entertainment,The Royalty Family,Vizio WatchFree+,name,The Royalty Family,,The Royalty Family,yes
+5271,Entertainment · Game Shows,Price is Right: Drew Carey,Vizio WatchFree+,name,The Price is Right: Drew Carey,,The Price is Right: Drew Carey,yes
+5272,Entertainment · Competition & Variety,The Royalty Family,Vizio WatchFree+,name,The Royalty Family,,The Royalty Family,yes
 5273,Sports,The Tennis Channel,FreeLiveSports,name,The Tennis Channel,,The Tennis Channel,yes
-5274,Entertainment,The Therapy Crouch,FreeLiveSports,name,The Therapy Crouch,,The Therapy Crouch,yes
+5274,Entertainment · Talk & Celebrity,The Therapy Crouch,FreeLiveSports,name,The Therapy Crouch,,The Therapy Crouch,yes
 5275,Documentary & Science,Timeline,TCL tv+,name,Timeline -TCL,,Timeline,yes
 5276,More Channels,TMJ4,Vizio WatchFree+,name,TMJ4,,TMJ4,no
 5277,More Channels,Todo Novelas,TCL tv+,name,Todo Novelas -TCL (Geo),,Todo Novelas (Geo),no
@@ -1630,8 +1630,8 @@ number,group,name,service,match,key,mychannels,original_name,include
 5293,More Channels,United Fight Alliance -SA,TCL tv+,name,United Fight Alliance -SA -TCL,,United Fight Alliance -SA,no
 5294,Sports,United Fight Alliance .US,TCL tv+,name,United Fight Alliance .US -TCL,,United Fight Alliance .US,yes
 5295,News,Valuetainment,Vizio WatchFree+,name,Valuetainment,,Valuetainment,yes
-5296,Entertainment,Vice: Dark Side Of,Vizio WatchFree+,name,Vice: Dark Side Of,,Vice: Dark Side Of,yes
-5297,Entertainment,Watch Mojo .US,TCL tv+,name,Watch Mojo .US -TCL,,Watch Mojo .US,yes
+5296,Entertainment · Talk & Celebrity,Vice: Dark Side Of,Vizio WatchFree+,name,Vice: Dark Side Of,,Vice: Dark Side Of,yes
+5297,Entertainment · Competition & Variety,Watch Mojo .US,TCL tv+,name,Watch Mojo .US -TCL,,Watch Mojo .US,yes
 5298,Kids & Family,Watchit Kid!,DistroTV,name,Watchit Kid!,,Watchit Kid!,no
 5299,Movies,Watchit Scream!,DistroTV,name,Watchit Scream!,,Watchit Scream!,yes
 5300,News,WAVE Now Louisville,Vizio WatchFree+,name,WAVE Now Louisville,,WAVE Now Louisville,yes
@@ -1682,7 +1682,7 @@ number,group,name,service,match,key,mychannels,original_name,include
 5345,Sci-Fi & Fantasy,Sci-Fi & Fantasy Movies,Vizio WatchFree+,name,Xumo Free Sci-Fi & Fantasy Movies,,Xumo Free Sci-Fi & Fantasy Movies,yes
 5346,Movies,Xumo Horror & Thriller,Vizio WatchFree+,name,Xumo Horror & Thriller,,Xumo Horror & Thriller,yes
 5347,More Channels,Yaquelaverite,TCL tv+,name,Yaquelaverite -TCL,,Yaquelaverite,no
-5348,Entertainment,Young Hollywood,TCL tv+,name,Young Hollywood -TCL,,Young Hollywood,yes
+5348,Entertainment · Talk & Celebrity,Young Hollywood,TCL tv+,name,Young Hollywood -TCL,,Young Hollywood,yes
 5349,Entertainment,ZHC,Vizio WatchFree+,name,ZHC,,ZHC,no
 7004,Sports,CombaTV (UK),Plex UK,id,64305451fc3be5947773c339-63f0ca427b78030ed9990309,,CombaTV,yes
 7007,Sports,Wrestling Legends TV (UK),Plex UK,id,64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5,,Wrestling Legends TV,yes

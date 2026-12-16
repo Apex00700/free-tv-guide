@@ -590,7 +590,7 @@ def main():
     visible = [e for e in entries if key(e) not in hidden]
     json.dump(health, open("site/health.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
-    style = lambda e: GROUP_STYLE.get(e["p"]["group"], ("#424242", "Entertainment"))
+    style = lambda e: GROUP_STYLE.get(e["p"]["group"], GROUP_STYLE.get(e["p"]["group"].split(" \u00b7 ")[0].strip(), ("#424242", "Entertainment")))
     genre_for = {e["gid"]: style(e)[1] for e in visible}
     guide_icon = {}
 
@@ -818,6 +818,9 @@ def main():
         card = logo_for[gid] if "/cards/" in (logo_for[gid] or "") else ""
         slug = re.sub(r"[^a-z0-9]+", "-", e["p"]["group"].lower()).strip("-")
         slug = BACKDROP_ALIAS.get(slug, slug)
+        if slug not in BACKDROPS and " \u00b7 " in e["p"]["group"]:
+            slug = re.sub(r"[^a-z0-9]+", "-", e["p"]["group"].split(" \u00b7 ")[0].lower()).strip("-")
+            slug = BACKDROP_ALIAS.get(slug, slug)
         def no_art_tag(start):
             """Picture for a show that has none: the group's themed backdrop stored on the Shield (rotates hourly),
             else the channel's colored card. Apex TV shows the channel's logo on the tile in that case."""
